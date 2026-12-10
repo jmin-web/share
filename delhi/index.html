@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>金色北印度 7 日 2 人私家行旅｜12/18–12/24 恆河 × 泰姬瑪哈陵 × 月亮井 × 風之宮</title>
-  <meta name="description" content="遵循高階編輯排版美學的印度風格 2 人私家行旅：2026/12/18 長榮直飛新德里銜接國內線直抵瓦拉那西，12/19 清晨即啟恆河日出遊船，12/24 清晨 04:20 返抵桃園。" />
+  <meta name="description" content="皇家勃根地紅 × 印度金箔絲綢編輯風格！2026/12/18 長榮直飛新德里銜接國內線直抵瓦拉那西，核心景點步行圈四星與古蹟官邸飯店雙人房含稅 NT$ 5,000 內。" />
 
   <!-- Editorial Typography: Noto Serif TC + Fraunces (Display/Numerals) + Noto Sans TC (Breathable Body) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -18,18 +18,21 @@
       theme: {
         extend: {
           colors: {
-            canvas: '#EFE5D3',        /* Jaipur Warm Sandstone Parchment */
-            card: '#FFFBF2',          /* Rajasthan Ivory Paper */
-            warm: '#F8EFE0',          /* Elevated Warm Sand */
-            peacock: '#163A42',       /* Royal Peacock Indigo (Primary Structure) */
-            'peacock-dark': '#0F2A30',
-            sindoor: '#C84B31',       /* Jaipur Terracotta / Sindoor Vermilion (Accent <5%) */
-            'sindoor-dark': '#A33822',
-            brass: '#B8822E',         /* Antique Marigold / Brass Gold */
-            'ink-strong': '#1A1410',
-            ink: '#352C26',           /* Warm Charcoal-Sepia Body */
-            muted: '#7A6E65',
-            hairline: '#C2B39E',
+            /* Inspired directly by style/ Royal Indian Editorial references */
+            canvas: '#F5ECE0',        /* Warm Antique Silk Ivory */
+            card: '#FFFDF8',          /* Cream Paper Card */
+            warm: '#EFE3D1',          /* Soft Sandstone Tonal Block */
+            royal: '#4E111B',         /* Royal Indian Burgundy / Maroon (Primary) */
+            'royal-deep': '#360A12',
+            'royal-soft': '#73212D',
+            gold: '#C89236',          /* Burnished Temple Gold / Marigold Ochre */
+            'gold-light': '#E4BA68',
+            terracotta: '#C4513B',    /* Jaipur Pink-City Terracotta Accent */
+            indigo: '#143342',        /* Heritage Peacock Indigo Secondary */
+            'ink-strong': '#231315',
+            ink: '#3C282A',           /* Warm Espresso-Sepia Body */
+            muted: '#7B6463',
+            hairline: '#D8C5B0',
           },
           fontFamily: {
             serif: ['"Noto Serif TC"', 'Georgia', 'serif'],
@@ -43,16 +46,16 @@
 
   <style>
     :root {
-      --bg-canvas: #EFE5D3;
-      --surface-card: #FFFBF2;
-      --surface-warm: #F8EFE0;
-      --primary: #163A42;
-      --accent: #C84B31;
-      --brass: #B8822E;
-      --ink-strong: #1A1410;
-      --ink-primary: #352C26;
-      --ink-muted: #7A6E65;
-      --hairline: #C2B39E;
+      --bg-canvas: #F5ECE0;
+      --surface-card: #FFFDF8;
+      --surface-warm: #EFE3D1;
+      --primary: #4E111B;         /* Royal Indian Burgundy */
+      --accent: #C89236;          /* Temple Gold */
+      --terracotta: #C4513B;      /* Jaipur Terracotta */
+      --indigo: #143342;
+      --ink-strong: #231315;
+      --ink-primary: #3C282A;
+      --ink-muted: #7B6463;
 
       /* DESIGN.md Organic Deceleration Curves */
       --ease-editorial: cubic-bezier(0.4, 0.4, 0, 1);
@@ -78,12 +81,18 @@
       -webkit-font-smoothing: antialiased;
     }
 
-    /* Subtle Indian Jaali Watermark Texture (Ultra-Restrained 4% opacity) */
-    .jaali-subtle {
-      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='72' viewBox='0 0 72 72'%3E%3Cg fill='none' stroke='%23B8822E' stroke-width='0.75' stroke-opacity='0.09'%3E%3Cpath d='M36 0L72 36L36 72L0 36Z'/%3E%3Ccircle cx='36' cy='36' r='11'/%3E%3Cpath d='M36 12V60M12 36H60'/%3E%3C/g%3E%3C/svg%3E");
+    /* Subtle Indian Lotus / Jaali Filigree Background (Inspired by style/ silk & damask patterns) */
+    .indian-damask {
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cg fill='none' stroke='%23C89236' stroke-width='0.75' stroke-opacity='0.11'%3E%3Cpath d='M40 4 C48 22 58 32 76 40 C58 48 48 58 40 76 C32 58 22 48 4 40 C22 32 32 22 40 4 Z'/%3E%3Ccircle cx='40' cy='40' r='8'/%3E%3Ccircle cx='40' cy='40' r='2.5' fill='%23C89236' fill-opacity='0.12'/%3E%3C/g%3E%3C/svg%3E");
     }
 
-    /* Vertical Japanese/Editorial Writing Mode */
+    /* Royal Burgundy Damask Band (Like style/6854bad...jpg & 24109ec...jpg) */
+    .royal-brocade {
+      background-color: #4E111B;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%23E4BA68' stroke-width='0.7' stroke-opacity='0.16'%3E%3Cpath d='M32 6 L38 26 L58 32 L38 38 L32 58 L26 38 L6 32 L26 26 Z'/%3E%3Ccircle cx='32' cy='32' r='4'/%3E%3C/g%3E%3C/svg%3E");
+    }
+
+    /* Vertical Editorial Writing Mode */
     .vertical-rl {
       writing-mode: vertical-rl;
       text-orientation: upright;
@@ -100,20 +109,9 @@
       opacity: 1;
       filter: blur(0);
     }
-    .reveal-drift {
-      opacity: 0;
-      transform: translateX(-20px);
-      transition: opacity var(--dur-slow) var(--ease-editorial),
-                  transform var(--dur-slow) var(--ease-editorial);
-    }
-    .reveal-drift.is-visible {
-      opacity: 1;
-      transform: translateX(0);
-    }
     .delay-100 { transition-delay: 100ms; }
     .delay-200 { transition-delay: 200ms; }
     .delay-300 { transition-delay: 300ms; }
-    .delay-400 { transition-delay: 400ms; }
 
     /* Hero Entrance Choreography */
     @keyframes heroFadeFocus {
@@ -122,7 +120,7 @@
     }
     .hero-choreo {
       opacity: 0;
-      animation: heroFadeFocus 1.4s var(--ease-cinematic) forwards;
+      animation: heroFadeFocus 1.3s var(--ease-cinematic) forwards;
     }
 
     /* 2. Dual-Layer Kinetic Text Roll-Up Button (DESIGN.md §4B-1) */
@@ -134,8 +132,8 @@
       gap: 0.65rem;
       overflow: hidden;
       transition: background-color var(--dur-fast) var(--ease-editorial),
-                  border-color var(--dur-fast) var(--ease-editorial),
-                  color var(--dur-fast) var(--ease-editorial);
+                  color var(--dur-fast) var(--ease-editorial),
+                  transform var(--dur-fast) var(--ease-editorial);
     }
     .btn-kinetic .kinetic-wrap {
       position: relative;
@@ -167,7 +165,7 @@
       opacity: 1;
     }
 
-    /* 3. Diagonal / Micro-Shift Icon Swap (DESIGN.md §4B-2) */
+    /* 3. Diagonal / Micro-Shift Icon Swap */
     .icon-swap {
       position: relative;
       display: inline-flex;
@@ -198,48 +196,31 @@
       transition-delay: 140ms;
     }
 
-    /* 4. Right-Edge Fixed Rail Staggered Character Cascade (DESIGN.md §4B-3) */
-    .rail-menu-btn .rail-static {
-      transition: opacity 100ms var(--ease-editorial);
-    }
-    .rail-menu-btn:hover .rail-static {
-      opacity: 0;
-    }
-    .rail-menu-btn .rail-char {
-      opacity: 0;
-      transition: opacity 300ms var(--ease-editorial);
-    }
+    /* 4. Right-Edge Fixed Rail Staggered Character Cascade */
+    .rail-menu-btn .rail-static { transition: opacity 100ms var(--ease-editorial); }
+    .rail-menu-btn:hover .rail-static { opacity: 0; }
+    .rail-menu-btn .rail-char { opacity: 0; transition: opacity 300ms var(--ease-editorial); }
     .rail-menu-btn:hover .rail-char:nth-child(1) { opacity: 1; transition-delay: 150ms; }
     .rail-menu-btn:hover .rail-char:nth-child(2) { opacity: 1; transition-delay: 200ms; }
     .rail-menu-btn:hover .rail-char:nth-child(3) { opacity: 1; transition-delay: 250ms; }
     .rail-menu-btn:hover .rail-char:nth-child(4) { opacity: 1; transition-delay: 300ms; }
 
-    /* 5. Ghost Link Dimming (DESIGN.md §4B-5) */
-    .link-ghost {
-      transition: opacity var(--dur-fast) var(--ease-editorial);
-    }
-    .link-ghost:hover {
-      opacity: 0.35;
-    }
+    .link-ghost { transition: opacity var(--dur-fast) var(--ease-editorial); }
+    .link-ghost:hover { opacity: 0.4; }
 
-    /* 6. Card Media Subtle Scale 1.05 (DESIGN.md §4B-4) */
-    .media-zoom {
-      overflow: hidden;
-    }
-    .media-zoom img {
-      transition: transform 500ms var(--ease-editorial);
-    }
+    /* 5. Card Media Subtle Scale 1.05 */
+    .media-zoom { overflow: hidden; }
+    .media-zoom img { transition: transform 550ms var(--ease-editorial); }
     .editorial-card:hover .media-zoom img,
-    .media-zoom:hover img {
-      transform: scale(1.05);
-    }
+    .media-zoom:hover img { transform: scale(1.05); }
 
-    /* 7. Overhanging Bookmark-Tab Editorial Card (DESIGN.md §3C) */
+    /* 6. Borderless Soft-Rounded Editorial Card (Royal Burgundy Shadow Tint) */
     .editorial-card {
       position: relative;
       background-color: var(--surface-card);
-      border: 1px solid rgba(194, 179, 158, 0.7);
-      border-radius: 2px;
+      border: none;
+      border-radius: 22px;
+      box-shadow: 0 14px 38px -16px rgba(78, 17, 27, 0.12), 0 2px 8px -2px rgba(60, 40, 42, 0.05);
     }
     .bookmark-ribbon {
       position: absolute;
@@ -248,70 +229,69 @@
       width: 64px;
       padding: 12px 0 14px;
       background-color: var(--primary);
-      color: var(--surface-card);
+      color: #FFFDF8;
       text-align: center;
+      border-radius: 6px 6px 14px 14px;
+      box-shadow: 0 10px 22px -6px rgba(78, 17, 27, 0.42);
       z-index: 10;
     }
-    .bookmark-ribbon--accent {
-      background-color: var(--accent);
+    .bookmark-ribbon--gold {
+      background-color: #B47B22;
+      box-shadow: 0 10px 22px -6px rgba(180, 123, 34, 0.42);
+    }
+    .bookmark-ribbon--terracotta {
+      background-color: var(--terracotta);
+      box-shadow: 0 10px 22px -6px rgba(196, 81, 59, 0.42);
     }
 
-    /* Clean Details Accordion */
     details > summary { list-style: none; }
     details > summary::-webkit-details-marker { display: none; }
     details[open] .chevron-icon { transform: rotate(180deg); }
     .chevron-icon { transition: transform var(--dur-fast) var(--ease-editorial); }
 
-    /* Native Dialog */
     dialog::backdrop {
-      background: rgba(15, 42, 48, 0.58);
+      background: rgba(54, 10, 18, 0.6);
       backdrop-filter: blur(4px);
     }
-    dialog[open] {
-      animation: heroFadeFocus 0.35s var(--ease-editorial) forwards;
-    }
+    dialog[open] { animation: heroFadeFocus 0.35s var(--ease-editorial) forwards; }
 
-    /* Drawer Overlay */
     .nav-drawer {
       transform: translateX(100%);
       transition: transform 450ms var(--ease-editorial);
     }
-    .nav-drawer.is-open {
-      transform: translateX(0);
-    }
+    .nav-drawer.is-open { transform: translateX(0); }
   </style>
 </head>
-<body class="jaali-subtle selection:bg-peacock selection:text-card">
+<body class="indian-damask selection:bg-royal selection:text-card">
+
+  <!-- Top Royal Burgundy & Temple Gold Filigree Trim (Inspired by style/6854bad...jpg) -->
+  <div class="h-1.5 w-full bg-gradient-to-r from-royal via-gold to-royal"></div>
 
   <!-- ==================== FIXED RIGHT-EDGE VERTICAL RAIL (DESIGN.md §3A) ==================== -->
-  <aside aria-label="側邊導覽軌道" class="fixed top-0 right-0 z-40 h-screen w-14 sm:w-[74px] flex flex-col items-center justify-between py-7 pointer-events-none">
-    <!-- Top-Right Minimal Label -->
+  <aside aria-label="側邊導覽軌道" class="fixed top-0 right-0 z-40 h-screen w-14 sm:w-[74px] flex flex-col items-center justify-between py-8 pointer-events-none">
     <div class="pointer-events-auto flex flex-col items-center gap-1 text-center">
-      <a href="#cost-breakdown" class="link-ghost font-display text-sm sm:text-base tracking-widest text-peacock font-medium">
-        2<span class="text-muted mx-0.5">/</span>PAX
+      <a href="#cost-breakdown" class="link-ghost font-display text-sm sm:text-base tracking-widest text-royal font-medium">
+        2<span class="text-gold mx-0.5">/</span>PAX
       </a>
     </div>
 
-    <!-- Vertical 3-Line Hamburger + Staggered Character Cascade -->
     <button
       type="button"
       id="openDrawerBtn"
       aria-label="開啟旅程目錄"
-      class="rail-menu-btn pointer-events-auto flex flex-col items-center gap-4 py-3 px-2 text-peacock cursor-pointer focus:outline-none"
+      class="rail-menu-btn pointer-events-auto flex flex-col items-center gap-4 py-3 px-2 text-royal cursor-pointer focus:outline-none"
     >
       <span class="flex items-center gap-[5px] h-7" aria-hidden="true">
-        <span class="block w-[1.5px] h-full bg-peacock"></span>
-        <span class="block w-[1.5px] h-full bg-peacock"></span>
-        <span class="block w-[1.5px] h-full bg-sindoor"></span>
+        <span class="block w-[1.5px] h-full bg-royal"></span>
+        <span class="block w-[1.5px] h-full bg-gold"></span>
+        <span class="block w-[1.5px] h-full bg-royal"></span>
       </span>
 
       <span class="relative block w-5 h-[92px]">
-        <!-- Static label (fades out in 100ms) -->
-        <span class="rail-static vertical-rl absolute inset-0 flex items-center justify-center text-base font-serif tracking-[0.25em] text-peacock">
+        <span class="rail-static vertical-rl absolute inset-0 flex items-center justify-center text-base font-serif tracking-[0.25em] text-royal">
           旅程目錄
         </span>
-        <!-- Hover staggered cascade characters (50ms intervals) -->
-        <span class="absolute inset-0 flex flex-col items-center justify-between text-base font-serif text-sindoor font-bold" aria-hidden="true">
+        <span class="absolute inset-0 flex flex-col items-center justify-between text-base font-serif text-gold font-bold" aria-hidden="true">
           <span class="rail-char leading-none">旅</span>
           <span class="rail-char leading-none">程</span>
           <span class="rail-char leading-none">目</span>
@@ -320,68 +300,37 @@
       </span>
     </button>
 
-    <!-- Bottom Vertical Quick CTA -->
     <button
       type="button"
       data-open-modal
-      class="pointer-events-auto link-ghost vertical-rl text-base font-serif tracking-[0.22em] text-sindoor font-bold cursor-pointer"
+      class="pointer-events-auto link-ghost vertical-rl text-base font-serif tracking-[0.22em] text-terracotta font-bold cursor-pointer"
     >
       預約私家行
     </button>
   </aside>
 
-  <!-- ==================== SLIDE-OVER EDITORIAL INDEX DRAWER ==================== -->
-  <div id="drawerBackdrop" class="fixed inset-0 z-50 bg-peacock-dark/50 backdrop-blur-[2px] opacity-0 pointer-events-none transition-opacity duration-300"></div>
-  <nav id="navDrawer" aria-label="全站章節目錄" class="nav-drawer fixed top-0 right-0 z-50 h-full w-full max-w-md bg-peacock text-card p-8 sm:p-12 flex flex-col justify-between border-l border-brass/30">
-    <div class="flex items-center justify-between border-b border-card/15 pb-6">
+  <!-- ==================== SLIDE-OVER ROYAL BURGUNDY INDEX DRAWER ==================== -->
+  <div id="drawerBackdrop" class="fixed inset-0 z-50 bg-royal-deep/55 backdrop-blur-[2px] opacity-0 pointer-events-none transition-opacity duration-300"></div>
+  <nav id="navDrawer" aria-label="全站章節目錄" class="nav-drawer fixed top-0 right-0 z-50 h-full w-full max-w-md royal-brocade text-card p-8 sm:p-12 flex flex-col justify-between">
+    <div class="flex items-center justify-between border-b border-gold/25 pb-6">
       <div>
-        <p class="font-display text-base tracking-[0.18em] text-brass uppercase">INDEX</p>
+        <p class="font-display text-base tracking-[0.18em] text-gold-light uppercase">INDEX</p>
         <p class="font-serif text-2xl font-bold text-card mt-1">金色北印度 · 旅程目錄</p>
       </div>
-      <button type="button" id="closeDrawerBtn" aria-label="關閉目錄" class="w-11 h-11 rounded-full border border-card/25 flex items-center justify-center text-xl text-card hover:border-brass hover:text-brass transition-colors">✕</button>
+      <button type="button" id="closeDrawerBtn" aria-label="關閉目錄" class="w-11 h-11 rounded-full bg-card/10 flex items-center justify-center text-xl text-card hover:bg-gold hover:text-royal-deep transition-colors">✕</button>
     </div>
 
     <ul class="space-y-6 my-8">
-      <li>
-        <a href="#top" class="drawer-link group flex items-baseline justify-between border-b border-card/10 pb-3 hover:border-brass transition-colors">
-          <span class="font-serif text-xl font-semibold text-card group-hover:text-brass transition-colors">首屏序幕</span>
-          <span class="font-display text-base text-card/60 tracking-widest">PROLOGUE</span>
-        </a>
-      </li>
-      <li>
-        <a href="#overview" class="drawer-link group flex items-baseline justify-between border-b border-card/10 pb-3 hover:border-brass transition-colors">
-          <span class="font-serif text-xl font-semibold text-card group-hover:text-brass transition-colors">01 · 地理動線與空陸地圖</span>
-          <span class="font-display text-base text-card/60 tracking-widest">ROUTE MAP</span>
-        </a>
-      </li>
-      <li>
-        <a href="#itinerary" class="drawer-link group flex items-baseline justify-between border-b border-card/10 pb-3 hover:border-brass transition-colors">
-          <span class="font-serif text-xl font-semibold text-card group-hover:text-brass transition-colors">02 · 12/18–12/24 七日旅程</span>
-          <span class="font-display text-base text-card/60 tracking-widest">MODEL COURSE</span>
-        </a>
-      </li>
-      <li>
-        <a href="#cost-breakdown" class="drawer-link group flex items-baseline justify-between border-b border-card/10 pb-3 hover:border-brass transition-colors">
-          <span class="font-serif text-xl font-semibold text-card group-hover:text-brass transition-colors">03 · 透明費用與 2 人試算器</span>
-          <span class="font-display text-base text-card/60 tracking-widest">CALCULATOR</span>
-        </a>
-      </li>
-      <li>
-        <a href="#stay-dining" class="drawer-link group flex items-baseline justify-between border-b border-card/10 pb-3 hover:border-brass transition-colors">
-          <span class="font-serif text-xl font-semibold text-card group-hover:text-brass transition-colors">04 · 五星旅宿與北印美饌</span>
-          <span class="font-display text-base text-card/60 tracking-widest">STAYS & DINING</span>
-        </a>
-      </li>
-      <li>
-        <a href="#faq" class="drawer-link group flex items-baseline justify-between border-b border-card/10 pb-3 hover:border-brass transition-colors">
-          <span class="font-serif text-xl font-semibold text-card group-hover:text-brass transition-colors">05 · 行前實務問答</span>
-          <span class="font-display text-base text-card/60 tracking-widest">NOTES & FAQ</span>
-        </a>
-      </li>
+      <li><a href="#top" class="drawer-link group flex items-baseline justify-between pb-3 border-b border-card/10 hover:border-gold transition-colors"><span class="font-serif text-xl font-semibold text-card group-hover:text-gold-light">首屏序幕</span><span class="font-display text-base text-card/55 tracking-widest">PROLOGUE</span></a></li>
+      <li><a href="#overview" class="drawer-link group flex items-baseline justify-between pb-3 border-b border-card/10 hover:border-gold transition-colors"><span class="font-serif text-xl font-semibold text-card group-hover:text-gold-light">01 · 地理動線與空陸地圖</span><span class="font-display text-base text-card/55 tracking-widest">ROUTE MAP</span></a></li>
+      <li><a href="#itinerary" class="drawer-link group flex items-baseline justify-between pb-3 border-b border-card/10 hover:border-gold transition-colors"><span class="font-serif text-xl font-semibold text-card group-hover:text-gold-light">02 · 12/18–12/24 七日旅程</span><span class="font-display text-base text-card/55 tracking-widest">MODEL COURSE</span></a></li>
+      <li><a href="#cost-breakdown" class="drawer-link group flex items-baseline justify-between pb-3 border-b border-card/10 hover:border-gold transition-colors"><span class="font-serif text-xl font-semibold text-card group-hover:text-gold-light">03 · 透明費用與 2 人試算器</span><span class="font-display text-base text-card/55 tracking-widest">CALCULATOR</span></a></li>
+      <li><a href="#stay-dining" class="drawer-link group flex items-baseline justify-between pb-3 border-b border-card/10 hover:border-gold transition-colors"><span class="font-serif text-xl font-semibold text-card group-hover:text-gold-light">04 · 核心步行圈四星與古蹟旅宿</span><span class="font-display text-base text-card/55 tracking-widest">HERITAGE STAYS</span></a></li>
+      <li><a href="#faq" class="drawer-link group flex items-baseline justify-between pb-3 border-b border-card/10 hover:border-gold transition-colors"><span class="font-serif text-xl font-semibold text-card group-hover:text-gold-light">05 · 行前實務問答</span><span class="font-display text-base text-card/55 tracking-widest">NOTES & FAQ</span></a></li>
     </ul>
 
     <div class="space-y-4">
-      <button type="button" data-open-modal class="drawer-link btn-kinetic w-full py-4 px-6 bg-sindoor hover:bg-sindoor-dark text-card text-base font-bold tracking-widest">
+      <button type="button" data-open-modal class="drawer-link btn-kinetic w-full py-4 px-6 rounded-full bg-gold hover:bg-gold-light text-royal-deep text-base font-bold tracking-widest">
         <span class="kinetic-wrap">
           <span class="label-primary">立即預約 2 人私家行旅</span>
           <span class="label-clone" aria-hidden="true">立即預約 2 人私家行旅</span>
@@ -391,82 +340,84 @@
     </div>
   </nav>
 
-  <!-- ==================== 00. FOUR-POINT ASYMMETRIC INDIAN EDITORIAL HERO (DESIGN.md §3A) ==================== -->
+  <!-- ==================== 00. ROYAL INDIAN EDITORIAL HERO (Inspired by style/ Scalloped Arch & Burgundy Gold) ==================== -->
   <section id="top" class="relative isolate min-h-screen w-full overflow-hidden flex flex-col justify-between pr-12 sm:pr-20">
-    <!-- Atmospheric Full-Bleed Background with Warm Sandstone Top & Soft Mist Fade Bottom -->
+    <!-- Left Vertical Royal Burgundy Brocade Trim (Inspired directly by style/6854bad...jpg left border) -->
+    <div class="pointer-events-none hidden lg:block absolute left-0 inset-y-0 w-7 royal-brocade z-10 opacity-95"></div>
+
+    <!-- Full-Bleed Atmospheric Taj Mahal Background with Silk Ivory Top & Mist Fade Bottom -->
     <div class="pointer-events-none absolute inset-0 z-0">
       <img
         src="https://images.unsplash.com/photo-1564507592333-c60657eea523?auto=format&fit=crop&w=2000&q=85"
         alt="清晨柔光下的泰姬瑪哈陵與倒影池"
-        class="w-full h-[90%] object-cover object-[center_35%] translate-y-[12%] opacity-90"
+        class="w-full h-[90%] object-cover object-[center_35%] translate-y-[11%] opacity-90"
       />
-      <!-- Top Warm Sandstone Sky Veil (Merging seamlessly into horizon) -->
-      <div class="absolute inset-x-0 top-0 h-[48%]" style="background: linear-gradient(180deg, #EFE5D3 0%, #EFE5D3 34%, rgba(239,229,211,0.72) 68%, rgba(239,229,211,0) 100%);"></div>
-      <!-- Bottom Mist Feather Fade into #EFE5D3 (Zero Hard Line — DESIGN.md §2) -->
-      <div class="absolute inset-x-0 bottom-0 h-[34%]" style="background: linear-gradient(0deg, #EFE5D3 0%, #EFE5D3 24%, rgba(239,229,211,0.78) 62%, rgba(239,229,211,0) 100%);"></div>
+      <!-- Warm Marigold Sun Glow Halo (Inspired by style/2998e3c...jpg Jaipur golden sun) -->
+      <div class="absolute left-1/2 -translate-x-1/2 top-[15%] w-[460px] h-[460px] rounded-full opacity-35" style="background: radial-gradient(circle, #E8A638 0%, rgba(232,166,56,0) 70%);"></div>
+      <!-- Top Antique Silk Ivory Sky Veil -->
+      <div class="absolute inset-x-0 top-0 h-[48%]" style="background: linear-gradient(180deg, #F5ECE0 0%, #F5ECE0 34%, rgba(245,236,224,0.75) 68%, rgba(245,236,224,0) 100%);"></div>
+      <!-- Bottom Mist Feather Fade into #F5ECE0 -->
+      <div class="absolute inset-x-0 bottom-0 h-[34%]" style="background: linear-gradient(0deg, #F5ECE0 0%, #F5ECE0 25%, rgba(245,236,224,0.80) 64%, rgba(245,236,224,0) 100%);"></div>
     </div>
 
-    <!-- Subtle Indian Mughal Arch Hairline Frame Ornament (Center-Top) -->
-    <svg class="pointer-events-none absolute left-1/2 -translate-x-1/2 top-7 w-[340px] sm:w-[520px] text-brass/55 z-10" viewBox="0 0 520 72" fill="none" aria-hidden="true">
-      <path d="M10 62 C110 62 180 48 260 10 C340 48 410 62 510 62" stroke="currentColor" stroke-width="1" />
-      <circle cx="260" cy="10" r="3" fill="currentColor" />
-      <circle cx="236" cy="22" r="1.5" fill="currentColor" />
-      <circle cx="284" cy="22" r="1.5" fill="currentColor" />
+    <!-- Scalloped Indian Mughal Jharokha Arch Ornament (Center-Top) -->
+    <svg class="pointer-events-none absolute left-1/2 -translate-x-1/2 top-6 w-[360px] sm:w-[580px] text-gold/75 z-10" viewBox="0 0 580 78" fill="none" aria-hidden="true">
+      <path d="M16 68 C70 68 105 56 145 48 C185 40 225 46 290 12 C355 46 395 40 435 48 C475 56 510 68 564 68" stroke="currentColor" stroke-width="1.3" />
+      <path d="M290 2 L294 10 L290 18 L286 10 Z" fill="currentColor" />
+      <circle cx="255" cy="27" r="2" fill="currentColor" />
+      <circle cx="325" cy="27" r="2" fill="currentColor" />
     </svg>
 
-    <!-- 1. Top-Left Anchor: Poetic 2-Line Tagline -->
+    <!-- 1. Top-Left Anchor: Royal Lotus & 2-Line Poetic Tagline -->
     <div class="relative z-10 pt-8 sm:pt-10 pl-6 sm:pl-14 lg:pl-20 hero-choreo" style="animation-delay: 0.15s;">
-      <div class="flex items-start gap-3">
-        <!-- Minimal Brass Lotus Emblem -->
-        <svg class="w-7 h-7 text-sindoor mt-1 shrink-0" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-          <path d="M16 4C19.2 9.5 20.5 14.5 16 23C11.5 14.5 12.8 9.5 16 4Z" fill="currentColor"/>
-          <path d="M16 23C10.5 20.5 6.8 16.5 6 11C10.5 12 13.5 15.8 16 23Z" fill="#B8822E"/>
-          <path d="M16 23C21.5 20.5 25.2 16.5 26 11C21.5 12 18.5 15.8 16 23Z" fill="#B8822E"/>
-          <path d="M8 25.5H24" stroke="#163A42" stroke-width="1.6" stroke-linecap="round"/>
+      <div class="flex items-start gap-3.5">
+        <svg class="w-8 h-8 text-royal mt-1 shrink-0" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <path d="M18 4 C21.5 11 23 16.5 18 26 C13 16.5 14.5 11 18 4 Z" fill="currentColor"/>
+          <path d="M18 26 C11.5 23 7.5 18.5 6.5 12 C11.5 13.5 15 17.5 18 26 Z" fill="#C89236"/>
+          <path d="M18 26 C24.5 23 28.5 18.5 29.5 12 C24.5 13.5 21 17.5 18 26 Z" fill="#C89236"/>
+          <path d="M9 29 H27" stroke="#4E111B" stroke-width="1.6" stroke-linecap="round"/>
+          <circle cx="18" cy="32.5" r="1.6" fill="#C89236"/>
         </svg>
-        <div class="font-serif text-lg font-semibold text-peacock leading-[1.65] tracking-[0.14em]">
+        <div class="font-serif text-lg font-semibold text-royal leading-[1.65] tracking-[0.14em]">
           <p>穿越千年的恆河火光，</p>
           <p>以兩人的步調慢讀北印度。</p>
         </div>
       </div>
     </div>
 
-    <!-- 2. Offset Center-Upper Display Title (Floating Over Horizon) -->
+    <!-- 2. Offset Center-Upper Display Title -->
     <div class="relative z-10 max-w-4xl mx-auto px-6 text-center mt-4 sm:mt-8 hero-choreo" style="animation-delay: 0.45s;">
-      <p class="font-display text-base sm:text-lg tracking-[0.22em] text-sindoor uppercase mb-2.5">
-        NORTH INDIA PRIVATE JOURNEY · 2026.12.18 — 12.24
+      <p class="font-display text-base sm:text-lg tracking-[0.22em] text-terracotta uppercase mb-2.5">
+        ROYAL NORTH INDIA · 2026.12.18 — 12.24
       </p>
-      <h1 class="font-serif text-4xl sm:text-6xl lg:text-[4.25rem] font-bold text-peacock tracking-[0.12em] leading-[1.2] drop-shadow-[0_2px_16px_rgba(239,229,211,0.9)]">
+      <h1 class="font-serif text-4xl sm:text-6xl lg:text-[4.35rem] font-bold text-royal tracking-[0.14em] leading-[1.2] drop-shadow-[0_2px_18px_rgba(245,236,224,0.95)]">
         金色北印度
       </h1>
       <div class="mt-3.5 flex items-center justify-center gap-4">
-        <span class="h-[1px] w-12 sm:w-20 bg-brass"></span>
-        <span class="font-serif text-lg sm:text-2xl font-semibold text-ink-strong tracking-[0.18em] drop-shadow-[0_1px_12px_rgba(239,229,211,0.95)]">恆河日出 × 大理石宮殿 × 粉紅之城</span>
-        <span class="h-[1px] w-12 sm:w-20 bg-brass"></span>
+        <span class="h-[1px] w-12 sm:w-20 bg-gold"></span>
+        <span class="font-serif text-lg sm:text-2xl font-semibold text-ink-strong tracking-[0.18em] drop-shadow-[0_1px_12px_rgba(245,236,224,0.95)]">恆河日出 × 泰姬瑪哈陵 × 粉紅之城</span>
+        <span class="h-[1px] w-12 sm:w-20 bg-gold"></span>
       </div>
     </div>
 
-    <!-- 3. Lower-Left Offset Vertical Editorial Block + Open Right Negative Space -->
-    <div class="relative z-10 max-w-[1380px] w-full mx-auto px-6 sm:px-14 lg:px-20 pb-12 sm:pb-16 pt-12 sm:pt-16 grid grid-cols-1 lg:grid-cols-12 items-end gap-8">
-      <!-- Left Offset Vertical-RL Poetic Lead (DESIGN.md §3A-4) -->
-      <div class="lg:col-span-7 flex flex-col sm:flex-row items-start sm:items-end gap-8 hero-choreo" style="animation-delay: 0.85s;">
-        <div class="hidden sm:flex flex-row-reverse items-start gap-5 bg-card/85 backdrop-blur-sm border border-hairline/70 px-7 py-6">
-          <p class="vertical-rl font-serif text-lg font-semibold text-peacock tracking-[0.22em] leading-none">十二月十八日啟程、</p>
-          <p class="vertical-rl font-serif text-lg font-semibold text-peacock tracking-[0.22em] leading-none">直飛德里當晚轉瓦拉那西，</p>
-          <p class="vertical-rl font-serif text-lg font-semibold text-peacock tracking-[0.22em] leading-none">清晨迎恆河薄霧金光，</p>
-          <p class="vertical-rl font-serif text-lg font-semibold text-sindoor tracking-[0.22em] leading-none">兩人專車獨享七日慢旅。</p>
+    <!-- 3. Lower-Left Offset Vertical Editorial Block + Soft Rounded Spec Strip -->
+    <div class="relative z-10 max-w-[1380px] w-full mx-auto px-6 sm:px-14 lg:px-20 pb-12 sm:pb-16 pt-10 sm:pt-14 grid grid-cols-1 lg:grid-cols-12 items-end gap-8">
+      <div class="lg:col-span-7 flex flex-col sm:flex-row items-start sm:items-end gap-7 hero-choreo" style="animation-delay: 0.85s;">
+        <div class="hidden sm:flex flex-row-reverse items-start gap-5 bg-card/90 backdrop-blur-md rounded-2xl shadow-lg shadow-royal/10 px-7 py-6">
+          <p class="vertical-rl font-serif text-lg font-semibold text-royal tracking-[0.22em] leading-none">十二月十八日啟程、</p>
+          <p class="vertical-rl font-serif text-lg font-semibold text-royal tracking-[0.22em] leading-none">直飛德里當晚轉瓦拉那西，</p>
+          <p class="vertical-rl font-serif text-lg font-semibold text-royal tracking-[0.22em] leading-none">下榻景點步行圈古蹟旅宿，</p>
+          <p class="vertical-rl font-serif text-lg font-semibold text-terracotta tracking-[0.22em] leading-none">兩人專車獨享七日慢旅。</p>
           <p class="vertical-rl font-sans text-base text-muted tracking-[0.15em] leading-none pt-1">長榮 BR367 / BR368 直飛來回</p>
         </div>
 
-        <!-- Mobile Fallback Horizontal Copy -->
-        <div class="sm:hidden bg-card/90 border border-hairline/80 p-5 space-y-2">
-          <p class="font-serif text-lg font-bold text-peacock">12/18 長榮直飛當晚轉抵瓦拉那西</p>
-          <p class="text-base text-ink leading-relaxed">12/19 清晨 05:30 恆河日出木船、泰姬瑪哈陵、千層月亮井與風之宮，2 人專車獨享 7 日慢旅。</p>
+        <div class="sm:hidden bg-card/92 rounded-2xl shadow-md p-5 space-y-2">
+          <p class="font-serif text-lg font-bold text-royal">12/18 長榮直飛當晚轉抵瓦拉那西</p>
+          <p class="text-base text-ink leading-relaxed">住進河壇、泰姬東門與風之宮步行圈四星與古蹟飯店，2 人專車獨享 7 日北印慢旅。</p>
         </div>
 
-        <!-- Kinetic CTA Pair -->
         <div class="flex flex-col gap-3.5">
-          <a href="#itinerary" class="btn-kinetic px-8 py-4 bg-peacock hover:bg-peacock-dark text-card text-base font-semibold tracking-[0.14em]">
+          <a href="#itinerary" class="btn-kinetic px-8 py-4 rounded-full bg-royal hover:bg-royal-deep text-card text-base font-semibold tracking-[0.14em] shadow-lg shadow-royal/25">
             <span class="kinetic-wrap">
               <span class="label-primary">探索七日逐日旅程</span>
               <span class="label-clone" aria-hidden="true">探索七日逐日旅程</span>
@@ -476,7 +427,7 @@
               <svg class="icon-clone" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M17 7H8M17 7v9"/></svg>
             </span>
           </a>
-          <a href="#cost-breakdown" class="btn-kinetic px-8 py-3.5 bg-card/90 border border-peacock text-peacock hover:bg-sindoor hover:border-sindoor hover:text-card text-base font-semibold tracking-[0.14em]">
+          <a href="#cost-breakdown" class="btn-kinetic px-8 py-3.5 rounded-full bg-card/92 text-royal hover:bg-gold hover:text-royal-deep text-base font-semibold tracking-[0.14em] shadow-md shadow-royal/10">
             <span class="kinetic-wrap">
               <span class="label-primary">進入 2 人費用試算器</span>
               <span class="label-clone" aria-hidden="true">進入 2 人費用試算器</span>
@@ -485,61 +436,56 @@
         </div>
       </div>
 
-      <!-- Right 5 Cols: Minimal Architectural Spec Strip (Low-profile, preserves negative space) -->
       <div class="lg:col-span-5 hero-choreo" style="animation-delay: 1.1s;">
-        <div class="grid grid-cols-2 bg-card/90 backdrop-blur-sm border border-hairline/80 divide-x divide-y divide-hairline/60">
-          <div class="p-4 sm:p-5">
+        <div class="grid grid-cols-2 rounded-2xl shadow-lg shadow-royal/10 overflow-hidden gap-px bg-hairline/35">
+          <div class="p-4 sm:p-5 bg-card/95">
             <p class="font-display text-base text-muted tracking-wider">DATES</p>
-            <p class="font-serif text-lg font-bold text-peacock tabular-nums mt-0.5">12/18 — 12/24 晨</p>
+            <p class="font-serif text-lg font-bold text-royal tabular-nums mt-0.5">12/18 — 12/24 晨</p>
           </div>
-          <div class="p-4 sm:p-5">
+          <div class="p-4 sm:p-5 bg-card/95">
             <p class="font-display text-base text-muted tracking-wider">PRIVATE GROUP</p>
-            <p class="font-serif text-lg font-bold text-sindoor mt-0.5">2 人成行・專車</p>
+            <p class="font-serif text-lg font-bold text-terracotta mt-0.5">2 人成行・專車</p>
           </div>
-          <div class="p-4 sm:p-5">
-            <p class="font-display text-base text-muted tracking-wider">5★ STAYS AVG.</p>
-            <p class="font-serif text-lg font-bold text-peacock tabular-nums mt-0.5">NT$ 3,600 / 人晚</p>
+          <div class="p-4 sm:p-5 bg-card/95">
+            <p class="font-display text-base text-muted tracking-wider">WALKING STAYS</p>
+            <p class="font-serif text-lg font-bold text-royal tabular-nums mt-0.5">均 NT$ 1,880 / 人晚</p>
           </div>
-          <div class="p-4 sm:p-5">
+          <div class="p-4 sm:p-5 bg-card/95">
             <p class="font-display text-base text-muted tracking-wider">EST. PER PAX</p>
-            <p class="font-serif text-lg font-bold text-sindoor tabular-nums mt-0.5" id="heroRefPrice">NT$ 36,725 起</p>
+            <p class="font-serif text-lg font-bold text-terracotta tabular-nums mt-0.5" id="heroRefPrice">NT$ 30,600 / 人</p>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ==================== MAIN CONTENT CONTAINER (Breathable Margins, Safe Right Rail) ==================== -->
+  <!-- ==================== MAIN CONTENT ==================== -->
   <main class="max-w-[1380px] mx-auto px-6 sm:px-12 lg:px-16 pr-16 sm:pr-24 py-20 sm:py-28 space-y-32 sm:space-y-40">
 
-    <!-- ==================== 01. EDITORIAL 3-COLUMN INTRO + ROUTE MAP (DESIGN.md §3B) ==================== -->
+    <!-- ==================== 01. EDITORIAL 3-COLUMN INTRO + ROUTE MAP ==================== -->
     <section id="overview" class="space-y-16">
-      <!-- Asymmetric 3-Column Editorial Spread: Vertical-RL Heading | Breathable Copy | Hairline Map -->
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-start">
-
-        <!-- Left 2 Cols: Vertical-RL Display Manifesto -->
         <div class="lg:col-span-2 flex lg:justify-center reveal-blur">
-          <h2 class="lg:vertical-rl font-serif text-3xl sm:text-[34px] font-bold text-ink-strong tracking-[0.18em] leading-[1.35] lg:leading-[1.45]">
+          <h2 class="lg:vertical-rl font-serif text-3xl sm:text-[34px] font-bold text-royal tracking-[0.18em] leading-[1.35] lg:leading-[1.45]">
             從恆河晨霧，<br class="hidden lg:inline" />走向粉紅宮殿。
           </h2>
         </div>
 
-        <!-- Middle 4 Cols: Staggered-Baseline Breathable Editorial Copy -->
-        <div class="lg:col-span-4 lg:pt-20 space-y-7 reveal-blur delay-100">
-          <p class="font-display text-lg tracking-[0.16em] text-sindoor uppercase">01 / GEOGRAPHY & ROUTE</p>
+        <div class="lg:col-span-4 lg:pt-16 space-y-7 reveal-blur delay-100">
+          <p class="font-display text-lg tracking-[0.16em] text-gold uppercase">01 / GEOGRAPHY & ROUTE</p>
           <p class="text-lg font-medium text-ink leading-[2.2] tracking-[0.1em]">
-            12 月 18 日搭長榮直飛抵達新德里，當晚不進城、直接銜接國內線跨越 670 公里飛往瓦拉那西，讓 12 月 19 日清晨 05:30 就能滑入恆河金光。
+            12 月 18 日搭長榮直飛抵達新德里，當晚不進城、直接銜接國內線跨越 670 公里飛往瓦拉那西，並下榻<strong>核心景點步行圈四星與古蹟官邸飯店</strong>，清晨免拉車就能步入恆河與泰姬東門。
           </p>
           <p class="text-lg text-ink/85 leading-[2.15] tracking-[0.08em]">
-            瓦拉那西與齋浦爾各連泊 2 晚免去天天收行李的疲憊；金三角陸路順向串聯亞格拉、阿巴內里月亮井與齋浦爾，全程專屬 Innova Crysta 包車不走回頭路。
+            瓦拉那西與齋浦爾各連泊 2 晚，雙人房含稅全數壓在 TWD 5,000／晚以內（均價約 TWD 3,760／房晚，即每人 TWD 1,880／晚），兼具絕佳地段與高雅質感。
           </p>
 
-          <div class="pt-3">
+          <div class="pt-2">
             <a
               href="https://www.google.com/maps/dir/Indira+Gandhi+International+Airport,+New+Delhi/Taj+Mahal,+Agra/Chand+Baori,+Abhaneri/Hawa+Mahal,+Jaipur/New+Delhi"
               target="_blank"
               rel="noopener noreferrer"
-              class="group inline-flex items-center gap-2.5 text-base font-bold text-peacock border-b border-peacock pb-1 hover:text-sindoor hover:border-sindoor transition-colors"
+              class="group inline-flex items-center gap-2.5 text-base font-bold text-royal pb-1 hover:text-terracotta transition-colors"
             >
               <span>開啟 Google Maps 金三角陸路動線</span>
               <span class="icon-swap" aria-hidden="true">
@@ -550,33 +496,30 @@
           </div>
         </div>
 
-        <!-- Right 6 Cols: Hairline Editorial SVG Map with Crisp Rectangular Callout Tags -->
         <div class="lg:col-span-6 reveal-blur delay-200">
-          <div class="editorial-card p-5 sm:p-7">
-            <!-- Crisp Editorial Map Header Tags (Mirroring DESIGN.md §3B) -->
-            <div class="flex flex-wrap items-center justify-between gap-3 pb-5 mb-5 border-b border-hairline/60">
+          <div class="editorial-card p-6 sm:p-8">
+            <div class="flex flex-wrap items-center justify-between gap-3 pb-5 mb-5 border-b border-hairline/40">
               <div class="flex flex-wrap items-center gap-2">
-                <span class="px-3.5 py-1 bg-peacock text-card font-display text-base tracking-[0.12em]">NORTH INDIA</span>
-                <span class="px-3.5 py-1 bg-white border border-hairline text-ink font-serif text-base font-semibold">五城相對位置與空陸交通</span>
+                <span class="px-4 py-1 rounded-full bg-royal text-gold-light font-display text-base tracking-[0.12em]">NORTH INDIA</span>
+                <span class="px-4 py-1 rounded-full bg-warm text-ink font-serif text-base font-semibold">五城相對位置與空陸交通</span>
               </div>
               <div class="flex items-center gap-4 text-base text-muted">
-                <span class="inline-flex items-center gap-1.5"><span class="w-5 border-t-2 border-dashed border-sindoor"></span>國內線</span>
-                <span class="inline-flex items-center gap-1.5"><span class="w-5 border-t-2 border-peacock"></span>專車</span>
+                <span class="inline-flex items-center gap-1.5"><span class="w-5 border-t-2 border-dashed border-terracotta"></span>國內線</span>
+                <span class="inline-flex items-center gap-1.5"><span class="w-5 border-t-2 border-royal"></span>專車</span>
               </div>
             </div>
 
             <svg viewBox="0 0 840 490" class="w-full h-auto" role="img" aria-label="北印度新德里、亞格拉、阿巴內里月亮井、齋浦爾與瓦拉那西相對地理位置與交通時間地圖">
               <defs>
-                <marker id="arrowPeacock" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#163A42" />
+                <marker id="arrowRoyal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#4E111B" />
                 </marker>
-                <marker id="arrowSindoor" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#C84B31" />
+                <marker id="arrowTerra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#C4513B" />
                 </marker>
               </defs>
 
-              <!-- Hairline Graticule -->
-              <g stroke="#DDD0BC" stroke-width="1" stroke-dasharray="3 4">
+              <g stroke="#E4D7C5" stroke-width="1" stroke-dasharray="3 4">
                 <line x1="30" y1="100" x2="810" y2="100" />
                 <line x1="30" y1="240" x2="810" y2="240" />
                 <line x1="30" y1="380" x2="810" y2="380" />
@@ -585,74 +528,67 @@
                 <line x1="700" y1="30" x2="700" y2="460" />
               </g>
 
-              <!-- Ganges River Basin -->
-              <path d="M 285 45 C 330 140, 420 260, 770 405" fill="none" stroke="#CFE0E2" stroke-width="13" stroke-linecap="round" opacity="0.75" />
-              <text x="530" y="348" fill="#46707A" font-size="16" font-weight="600" font-family="Noto Serif TC, serif" transform="rotate(24 530 348)">恆河流域方向</text>
+              <path d="M 285 45 C 330 140, 420 260, 770 405" fill="none" stroke="#D2E0E3" stroke-width="13" stroke-linecap="round" opacity="0.75" />
+              <text x="530" y="348" fill="#466B75" font-size="16" font-weight="600" font-family="Noto Serif TC, serif" transform="rotate(24 530 348)">恆河流域方向</text>
 
-              <!-- Compass -->
               <g transform="translate(768, 65)">
-                <circle cx="0" cy="0" r="22" fill="#FFFBF2" stroke="#B8822E" stroke-width="1.4" />
-                <path d="M 0 -14 L 4.5 0 L 0 14 L -4.5 0 Z" fill="#163A42" />
-                <text x="0" y="-27" text-anchor="middle" fill="#163A42" font-size="15" font-weight="700" font-family="Fraunces, serif">N</text>
+                <circle cx="0" cy="0" r="22" fill="#FFFDF8" stroke="#C89236" stroke-width="1.4" />
+                <path d="M 0 -14 L 4.5 0 L 0 14 L -4.5 0 Z" fill="#4E111B" />
+                <text x="0" y="-27" text-anchor="middle" fill="#4E111B" font-size="15" font-weight="700" font-family="Fraunces, serif">N</text>
               </g>
 
-              <!-- Domestic Flight -->
-              <path d="M 295 108 Q 545 110 688 356" fill="none" stroke="#C84B31" stroke-width="2.6" stroke-dasharray="7 5" marker-end="url(#arrowSindoor)" marker-start="url(#arrowSindoor)" />
-              <rect x="440" y="148" width="218" height="56" rx="2" fill="#FFFBF2" stroke="#C84B31" stroke-width="1.2" />
-              <text x="549" y="172" text-anchor="middle" fill="#C84B31" font-size="16" font-weight="700">✈ 國內線來回（670km）</text>
-              <text x="549" y="194" text-anchor="middle" fill="#7A6E65" font-size="15">單程約 1h 20–35m</text>
+              <path d="M 295 108 Q 545 110 688 356" fill="none" stroke="#C4513B" stroke-width="2.6" stroke-dasharray="7 5" marker-end="url(#arrowTerra)" marker-start="url(#arrowTerra)" />
+              <rect x="440" y="148" width="218" height="56" rx="12" fill="#FFFDF8" stroke="#C4513B" stroke-width="1.2" />
+              <text x="549" y="172" text-anchor="middle" fill="#C4513B" font-size="16" font-weight="700">✈ 國內線來回（670km）</text>
+              <text x="549" y="194" text-anchor="middle" fill="#7B6463" font-size="15">單程約 1h 20–35m</text>
 
-              <!-- Road 1: Delhi -> Agra -->
-              <path d="M 292 122 L 352 214" fill="none" stroke="#163A42" stroke-width="2.8" marker-end="url(#arrowPeacock)" />
-              <rect x="334" y="142" width="104" height="32" rx="2" fill="#FFFBF2" stroke="#163A42" stroke-width="1.2" />
-              <text x="386" y="164" text-anchor="middle" fill="#163A42" font-size="15" font-weight="700">🚗 3.5–4.5h</text>
+              <path d="M 292 122 L 352 214" fill="none" stroke="#4E111B" stroke-width="2.8" marker-end="url(#arrowRoyal)" />
+              <rect x="334" y="142" width="104" height="32" rx="10" fill="#FFFDF8" stroke="#4E111B" stroke-width="1.1" />
+              <text x="386" y="164" text-anchor="middle" fill="#4E111B" font-size="15" font-weight="700">🚗 3.5–4.5h</text>
 
-              <!-- Road 2 & 3 -->
-              <path d="M 342 232 L 266 247" fill="none" stroke="#163A42" stroke-width="2.8" marker-end="url(#arrowPeacock)" />
-              <text x="315" y="295" text-anchor="middle" fill="#163A42" font-size="15" font-weight="700">🚗 2.5–3.5h</text>
+              <path d="M 342 232 L 266 247" fill="none" stroke="#4E111B" stroke-width="2.8" marker-end="url(#arrowRoyal)" />
+              <text x="315" y="295" text-anchor="middle" fill="#4E111B" font-size="15" font-weight="700">🚗 2.5–3.5h</text>
 
-              <path d="M 232 254 L 166 266" fill="none" stroke="#163A42" stroke-width="2.8" marker-end="url(#arrowPeacock)" />
-              <text x="195" y="316" text-anchor="middle" fill="#163A42" font-size="15" font-weight="700">🚗 1.5–2.5h</text>
+              <path d="M 232 254 L 166 266" fill="none" stroke="#4E111B" stroke-width="2.8" marker-end="url(#arrowRoyal)" />
+              <text x="195" y="316" text-anchor="middle" fill="#4E111B" font-size="15" font-weight="700">🚗 1.5–2.5h</text>
 
-              <!-- Road 4: Jaipur -> Delhi -->
-              <path d="M 156 254 Q 190 165 268 118" fill="none" stroke="#163A42" stroke-width="2.8" marker-end="url(#arrowPeacock)" />
-              <rect x="76" y="152" width="112" height="32" rx="2" fill="#FFFBF2" stroke="#163A42" stroke-width="1.2" />
-              <text x="132" y="174" text-anchor="middle" fill="#163A42" font-size="15" font-weight="700">🚗 4.5–5.5h</text>
+              <path d="M 156 254 Q 190 165 268 118" fill="none" stroke="#4E111B" stroke-width="2.8" marker-end="url(#arrowRoyal)" />
+              <rect x="76" y="152" width="112" height="32" rx="10" fill="#FFFDF8" stroke="#4E111B" stroke-width="1.1" />
+              <text x="132" y="174" text-anchor="middle" fill="#4E111B" font-size="15" font-weight="700">🚗 4.5–5.5h</text>
 
-              <!-- City Pins -->
               <g>
-                <circle cx="282" cy="108" r="11" fill="#163A42" stroke="#FFFBF2" stroke-width="3" />
-                <text x="282" y="72" text-anchor="middle" fill="#163A42" font-size="17" font-weight="700" font-family="Noto Serif TC, serif">① 新德里 New Delhi</text>
-                <text x="282" y="92" text-anchor="middle" fill="#7A6E65" font-size="15">D1 直轉・D6 返台</text>
+                <circle cx="282" cy="108" r="11" fill="#4E111B" stroke="#FFFDF8" stroke-width="3" />
+                <text x="282" y="72" text-anchor="middle" fill="#4E111B" font-size="17" font-weight="700" font-family="Noto Serif TC, serif">① 新德里 New Delhi</text>
+                <text x="282" y="92" text-anchor="middle" fill="#7B6463" font-size="15">D1 直轉・D6 返台</text>
               </g>
               <g>
-                <circle cx="696" cy="368" r="11" fill="#C84B31" stroke="#FFFBF2" stroke-width="3" />
-                <text x="696" y="408" text-anchor="middle" fill="#C84B31" font-size="17" font-weight="700" font-family="Noto Serif TC, serif">② 瓦拉那西 Varanasi</text>
-                <text x="696" y="430" text-anchor="middle" fill="#7A6E65" font-size="15">連泊 2 晚・日出＋夜祭</text>
+                <circle cx="696" cy="368" r="11" fill="#C4513B" stroke="#FFFDF8" stroke-width="3" />
+                <text x="696" y="408" text-anchor="middle" fill="#C4513B" font-size="17" font-weight="700" font-family="Noto Serif TC, serif">② 瓦拉那西 Varanasi</text>
+                <text x="696" y="430" text-anchor="middle" fill="#7B6463" font-size="15">河壇步行圈連泊 2 晚</text>
               </g>
               <g>
-                <circle cx="360" cy="228" r="10" fill="#163A42" stroke="#FFFBF2" stroke-width="3" />
-                <text x="462" y="234" text-anchor="middle" fill="#163A42" font-size="17" font-weight="700" font-family="Noto Serif TC, serif">③ 亞格拉 Agra</text>
-                <text x="466" y="256" text-anchor="middle" fill="#7A6E65" font-size="15">泰姬瑪哈陵（D3–D4）</text>
+                <circle cx="360" cy="228" r="10" fill="#4E111B" stroke="#FFFDF8" stroke-width="3" />
+                <text x="462" y="234" text-anchor="middle" fill="#4E111B" font-size="17" font-weight="700" font-family="Noto Serif TC, serif">③ 亞格拉 Agra</text>
+                <text x="466" y="256" text-anchor="middle" fill="#7B6463" font-size="15">泰姬東門步行圈（D3–D4）</text>
               </g>
               <g>
-                <circle cx="248" cy="250" r="9" fill="#B8822E" stroke="#FFFBF2" stroke-width="3" />
-                <text x="255" y="352" text-anchor="middle" fill="#8C5F1B" font-size="16" font-weight="700" font-family="Noto Serif TC, serif">④ 阿巴內里月亮井</text>
-                <text x="255" y="374" text-anchor="middle" fill="#7A6E65" font-size="15">順向停留 1h（D4）</text>
-                <line x1="248" y1="261" x2="253" y2="330" stroke="#B8822E" stroke-width="1.2" stroke-dasharray="3 3" />
+                <circle cx="248" cy="250" r="9" fill="#C89236" stroke="#FFFDF8" stroke-width="3" />
+                <text x="255" y="352" text-anchor="middle" fill="#9A691B" font-size="16" font-weight="700" font-family="Noto Serif TC, serif">④ 阿巴內里月亮井</text>
+                <text x="255" y="374" text-anchor="middle" fill="#7B6463" font-size="15">順向停留 1h（D4）</text>
+                <line x1="248" y1="261" x2="253" y2="330" stroke="#C89236" stroke-width="1.2" stroke-dasharray="3 3" />
               </g>
               <g>
-                <circle cx="148" cy="268" r="10" fill="#163A42" stroke="#FFFBF2" stroke-width="3" />
-                <text x="118" y="410" text-anchor="middle" fill="#163A42" font-size="17" font-weight="700" font-family="Noto Serif TC, serif">⑤ 齋浦爾 Jaipur</text>
-                <text x="118" y="432" text-anchor="middle" fill="#7A6E65" font-size="15">風之宮・連泊 2 晚</text>
-                <line x1="145" y1="281" x2="122" y2="386" stroke="#163A42" stroke-width="1.2" stroke-dasharray="3 3" />
+                <circle cx="148" cy="268" r="10" fill="#4E111B" stroke="#FFFDF8" stroke-width="3" />
+                <text x="118" y="410" text-anchor="middle" fill="#4E111B" font-size="17" font-weight="700" font-family="Noto Serif TC, serif">⑤ 齋浦爾 Jaipur</text>
+                <text x="118" y="432" text-anchor="middle" fill="#7B6463" font-size="15">粉紅舊城圈連泊 2 晚</text>
+                <line x1="145" y1="281" x2="122" y2="386" stroke="#4E111B" stroke-width="1.2" stroke-dasharray="3 3" />
               </g>
 
               <g transform="translate(50, 462)">
-                <line x1="0" y1="0" x2="90" y2="0" stroke="#7A6E65" stroke-width="1.5" />
-                <line x1="0" y1="-4" x2="0" y2="4" stroke="#7A6E65" stroke-width="1.5" />
-                <line x1="90" y1="-4" x2="90" y2="4" stroke="#7A6E65" stroke-width="1.5" />
-                <text x="102" y="5" fill="#7A6E65" font-size="15">約 100 km（依實際經緯度繪製）</text>
+                <line x1="0" y1="0" x2="90" y2="0" stroke="#7B6463" stroke-width="1.5" />
+                <line x1="0" y1="-4" x2="0" y2="4" stroke="#7B6463" stroke-width="1.5" />
+                <line x1="90" y1="-4" x2="90" y2="4" stroke="#7B6463" stroke-width="1.5" />
+                <text x="102" y="5" fill="#7B6463" font-size="15">約 100 km（依實際經緯度繪製）</text>
               </g>
             </svg>
           </div>
@@ -660,79 +596,78 @@
       </div>
     </section>
 
-    <!-- ==================== 02. BOOKMARK-TAB EDITORIAL ITINERARY (DESIGN.md §3C) ==================== -->
+    <!-- ==================== 02. BOOKMARK-TAB EDITORIAL ITINERARY ==================== -->
     <section id="itinerary" class="space-y-16">
-      <!-- Signature 2x2 Stacked Character Section Header (DESIGN.md §2) -->
       <div class="text-center space-y-4 reveal-blur">
-        <div class="inline-grid grid-cols-2 gap-x-2 gap-y-0 font-serif text-[40px] font-bold text-ink-strong leading-[1.3] tracking-[0.06em]">
+        <div class="inline-grid grid-cols-2 gap-x-2 gap-y-0 font-serif text-[40px] font-bold text-royal leading-[1.3] tracking-[0.06em]">
           <span>七</span><span>日</span>
           <span>旅</span><span>程</span>
         </div>
-        <p class="font-display text-[19px] tracking-[0.16em] text-peacock uppercase">MODEL COURSE</p>
-        <p class="text-lg text-muted max-w-xl mx-auto">
-          12/18 直轉瓦拉那西・12/19 清晨即開跑｜瓦拉那西與齋浦爾各連泊 2 晚最從容。
+        <!-- Golden Lotus Divider (Inspired by style/6854bad...jpg) -->
+        <div class="flex items-center justify-center gap-3">
+          <span class="h-[1px] w-14 bg-gold/60"></span>
+          <span class="font-display text-[19px] tracking-[0.16em] text-gold uppercase">MODEL COURSE</span>
+          <span class="h-[1px] w-14 bg-gold/60"></span>
+        </div>
+        <p class="text-lg text-muted max-w-2xl mx-auto">
+          三城全數下榻核心景點步行圈四星或古蹟官邸飯店，清晨免搭車趕路，用最從容的節奏走讀北印。
         </p>
       </div>
 
-      <!-- Bookmark-Tab Day Cards Stack -->
       <div class="space-y-14">
 
         <!-- ===== DAY 1 ===== -->
         <article class="editorial-card pt-10 sm:pt-12 pb-8 px-6 sm:px-10 reveal-blur">
           <div class="bookmark-ribbon">
-            <span class="block font-display text-xs tracking-[0.18em] opacity-85">DAY</span>
+            <span class="block font-display text-xs tracking-[0.18em] text-gold-light">DAY</span>
             <span class="block font-display text-[36px] font-light leading-[1.15]">1</span>
           </div>
 
-          <!-- Header Row with Circular Duration Badge -->
-          <div class="flex flex-wrap items-start justify-between gap-4 pl-0 sm:pl-20 pb-6 border-b border-hairline/60">
+          <div class="flex flex-wrap items-start justify-between gap-4 pl-0 sm:pl-20 pb-6 border-b border-hairline/40">
             <div>
-              <p class="text-base font-semibold text-sindoor tracking-wider">12/18（五）· 桃園 ✈ 新德里 ✈ 瓦拉那西</p>
+              <p class="text-base font-semibold text-terracotta tracking-wider">12/18（五）· 桃園 ✈ 新德里 ✈ 瓦拉那西</p>
               <h3 class="font-serif text-2xl sm:text-[26px] font-bold text-ink-strong leading-[1.5] mt-1">
-                長榮直飛德里當晚順轉瓦拉那西，明晨即迎恆河日出。
+                長榮直飛德里當晚順轉瓦拉那西，入住河壇步行圈飯店。
               </h3>
             </div>
-            <div class="w-[74px] h-[74px] rounded-full border border-peacock/50 flex flex-col items-center justify-center shrink-0 text-peacock">
+            <div class="w-[74px] h-[74px] rounded-full bg-warm flex flex-col items-center justify-center shrink-0 text-royal">
               <span class="font-display text-xl font-normal leading-none">2</span>
               <span class="text-xs mt-1 tracking-wider">段航班</span>
             </div>
           </div>
 
           <div class="pt-7 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-            <!-- Horizontal Circular-Node Timeline (DESIGN.md §3C) -->
             <div class="lg:col-span-8 space-y-6">
               <p class="text-base text-ink/90 leading-[2]">
-                搭長榮 BR367 抵達新德里 T3 航廈後免進市區，直接在機場銜接國內線飛抵瓦拉那西，入住河岸五星飯店早早歇息，保留隔日 05:30 搭船的滿滿體力。
+                搭長榮 BR367 抵新德里 T3 航廈後免進城，直接在機場銜接國內線直抵瓦拉那西，專車送達達薩斯瓦梅朵河壇周邊飯店早早歇息，隔晨步行 3–8 分鐘即可登船。
               </p>
 
-              <!-- Horizontal Node Bar -->
               <div class="grid grid-cols-3 gap-2 pt-2 relative">
-                <div class="hidden sm:block absolute top-[26px] left-[16%] right-[16%] h-[1.5px] bg-hairline"></div>
-                <div class="hidden sm:block absolute top-[26px] left-[16%] right-[50%] h-[1.5px] bg-sindoor"></div>
+                <div class="hidden sm:block absolute top-[26px] left-[16%] right-[16%] h-[1.5px] bg-hairline/70"></div>
+                <div class="hidden sm:block absolute top-[26px] left-[16%] right-[50%] h-[1.5px] bg-gold"></div>
 
                 <div class="relative z-10 flex flex-col items-center text-center">
-                  <div class="w-14 h-14 rounded-full bg-card border-2 border-peacock flex items-center justify-center font-display text-sm font-semibold text-peacock">11:00</div>
+                  <div class="w-14 h-14 rounded-full bg-card shadow-sm flex items-center justify-center font-display text-sm font-semibold text-royal ring-2 ring-royal/20">11:00</div>
                   <p class="font-serif font-bold text-ink mt-2 text-base">桃園 TPE</p>
                   <p class="text-base text-muted">長榮 BR367</p>
                 </div>
                 <div class="relative z-10 flex flex-col items-center text-center">
-                  <div class="w-14 h-14 rounded-full bg-card border-2 border-sindoor flex items-center justify-center font-display text-sm font-semibold text-sindoor">18:30</div>
-                  <p class="font-serif font-bold text-sindoor mt-2 text-base">新德里轉機</p>
-                  <p class="text-base text-sindoor">國內線 1.5h</p>
+                  <div class="w-14 h-14 rounded-full bg-card shadow-sm flex items-center justify-center font-display text-sm font-semibold text-terracotta ring-2 ring-terracotta/40">18:30</div>
+                  <p class="font-serif font-bold text-terracotta mt-2 text-base">新德里轉機</p>
+                  <p class="text-base text-terracotta">國內線 1.5h</p>
                 </div>
                 <div class="relative z-10 flex flex-col items-center text-center">
-                  <div class="w-14 h-14 rounded-full bg-card border-2 border-peacock flex items-center justify-center font-display text-sm font-semibold text-peacock">21:15</div>
+                  <div class="w-14 h-14 rounded-full bg-card shadow-sm flex items-center justify-center font-display text-sm font-semibold text-royal ring-2 ring-royal/20">21:15</div>
                   <p class="font-serif font-bold text-ink mt-2 text-base">瓦拉那西</p>
                   <p class="text-base text-muted">專車入住早休</p>
                 </div>
               </div>
             </div>
 
-            <!-- Stay & Meal Box -->
-            <div class="lg:col-span-4 bg-warm/80 border border-hairline/60 p-5 space-y-2.5 text-base">
-              <p><strong class="text-peacock">餐食：</strong>午／機上餐　晚／飯店簡餐</p>
-              <p><strong class="text-peacock">住宿（NT$ 3,800／人）：</strong>瓦拉那西連泊第 1 晚・Taj Ganges / Guleria Kothi</p>
-              <a href="https://www.google.com/maps/search/?api=1&query=Taj+Ganges+Varanasi" target="_blank" rel="noopener noreferrer" class="group inline-flex items-center gap-1.5 text-sindoor font-semibold hover:opacity-75 transition-opacity">
+            <div class="lg:col-span-4 bg-warm/75 rounded-2xl p-5 space-y-2.5 text-base">
+              <p><strong class="text-royal">餐食：</strong>午／機上餐　晚／飯店簡餐</p>
+              <p><strong class="text-royal">住宿（均 NT$ 1,900／人晚）：</strong>瓦拉那西連泊第 1 晚・THE GANGES GRAND ／ Hotel JSR Ganga ／ Pearl Courtyard</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=THE+GANGES+GRAND+Varanasi" target="_blank" rel="noopener noreferrer" class="group inline-flex items-center gap-1.5 text-terracotta font-semibold">
                 <span>Google Maps 位置</span>
                 <span class="icon-swap" aria-hidden="true">
                   <svg class="icon-primary" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M17 7H8M17 7v9"/></svg>
@@ -745,28 +680,27 @@
 
         <!-- ===== DAY 2 ===== -->
         <article class="editorial-card pt-10 sm:pt-12 pb-8 px-6 sm:px-10 reveal-blur">
-          <div class="bookmark-ribbon bookmark-ribbon--accent">
-            <span class="block font-display text-xs tracking-[0.18em] opacity-85">DAY</span>
+          <div class="bookmark-ribbon bookmark-ribbon--terracotta">
+            <span class="block font-display text-xs tracking-[0.18em] opacity-90">DAY</span>
             <span class="block font-display text-[36px] font-light leading-[1.15]">2</span>
           </div>
 
-          <div class="flex flex-wrap items-start justify-between gap-4 pl-0 sm:pl-20 pb-6 border-b border-hairline/60">
+          <div class="flex flex-wrap items-start justify-between gap-4 pl-0 sm:pl-20 pb-6 border-b border-hairline/40">
             <div>
-              <p class="text-base font-semibold text-sindoor tracking-wider">12/19（六）· 瓦拉那西全日慢遊</p>
+              <p class="text-base font-semibold text-terracotta tracking-wider">12/19（六）· 瓦拉那西全日慢遊</p>
               <h3 class="font-serif text-2xl sm:text-[26px] font-bold text-ink-strong leading-[1.5] mt-1">
-                清晨恆河日出木船、老城絲綢巷弄與傍晚聖火夜祭。
+                步行 5 分鐘登恆河日出木船，午後漫步老城與傍晚夜祭。
               </h3>
             </div>
-            <div class="w-[74px] h-[74px] rounded-full border border-sindoor/50 flex flex-col items-center justify-center shrink-0 text-sindoor">
+            <div class="w-[74px] h-[74px] rounded-full bg-terracotta/10 flex flex-col items-center justify-center shrink-0 text-terracotta">
               <span class="font-display text-xl font-normal leading-none">2</span>
               <span class="text-xs mt-1 tracking-wider">晚連泊</span>
             </div>
           </div>
 
           <div class="pt-7 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-            <!-- Left ~42%: Dual Real Wikimedia Photos -->
             <div class="lg:col-span-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-4">
-              <figure class="media-zoom border border-hairline/60 bg-warm">
+              <figure class="media-zoom rounded-2xl overflow-hidden bg-warm">
                 <div class="aspect-[16/10] overflow-hidden">
                   <img
                     src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Boats_at_sunrise_Ganges_River_Varanasi_Uttar_Pradesh_Schwiki.jpg/1280px-Boats_at_sunrise_Ganges_River_Varanasi_Uttar_Pradesh_Schwiki.jpg"
@@ -775,9 +709,9 @@
                     loading="lazy"
                   />
                 </div>
-                <figcaption class="px-4 py-2 text-base text-muted">05:30 恆河專屬 2 人日出木船</figcaption>
+                <figcaption class="px-4 py-2.5 text-base text-muted">05:30 恆河專屬 2 人日出木船</figcaption>
               </figure>
-              <figure class="media-zoom border border-hairline/60 bg-warm">
+              <figure class="media-zoom rounded-2xl overflow-hidden bg-warm">
                 <div class="aspect-[16/10] overflow-hidden">
                   <img
                     src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Ganga_Aarti_in_evening_at_Dashashwamedh_ghat%2C_Varanasi.jpg/1280px-Ganga_Aarti_in_evening_at_Dashashwamedh_ghat%2C_Varanasi.jpg"
@@ -786,35 +720,33 @@
                     loading="lazy"
                   />
                 </div>
-                <figcaption class="px-4 py-2 text-base text-muted">17:30 達薩斯瓦梅朵河階夜祭</figcaption>
+                <figcaption class="px-4 py-2.5 text-base text-muted">17:30 達薩斯瓦梅朵河壇夜祭</figcaption>
               </figure>
             </div>
 
-            <!-- Right ~58%: Narrative + Horizontal Circular Timeline + Details -->
             <div class="lg:col-span-7 flex flex-col justify-between space-y-6">
               <p class="text-base text-ink/90 leading-[2.05]">
-                連泊兩晚的從容節奏：清晨 05:30 專屬木船滑入恆河晨霧，近距離見證百年河階晨禱與旭日；回飯店悠閒早餐補眠，午後漫步鹿野苑或老城絲綢巷，傍晚再賞震撼人心的七層聖火銅燈夜祭（Ganga Aarti）。
+                住在河壇步行圈的最大享受：清晨 05:30 免趕車、漫步數分鐘即登專屬木船迎恆河旭日；搭船後從容走回飯店享用早餐補眠，午後探訪鹿野苑與老城絲綢巷，傍晚再步往達薩斯瓦梅朵河壇參與聖火夜祭。
               </p>
 
-              <!-- Detailed Time Rows -->
-              <div class="divide-y divide-hairline/60 border-t border-b border-hairline/60 text-base">
+              <div class="divide-y divide-hairline/40 text-base">
                 <div class="py-3.5 grid grid-cols-1 sm:grid-cols-12 gap-2">
-                  <div class="sm:col-span-3 font-display font-medium text-sindoor tabular-nums">05:30–08:30</div>
+                  <div class="sm:col-span-3 font-display font-medium text-terracotta tabular-nums">05:30–08:30</div>
                   <div class="sm:col-span-9"><strong class="text-ink-strong">恆河日出專屬木船</strong>（12 月清晨約 8–12°C，備防風外套）</div>
                 </div>
                 <div class="py-3.5 grid grid-cols-1 sm:grid-cols-12 gap-2">
-                  <div class="sm:col-span-3 font-display font-medium text-peacock tabular-nums">09:00–15:30</div>
-                  <div class="sm:col-span-9"><strong class="text-ink-strong">飯店早餐午休 ＋ 鹿野苑 ／ 老城巷弄</strong>（佛陀初轉法輪聖地）</div>
+                  <div class="sm:col-span-3 font-display font-medium text-royal tabular-nums">09:00–15:30</div>
+                  <div class="sm:col-span-9"><strong class="text-ink-strong">飯店早餐補眠 ＋ 鹿野苑 ／ 老城巷弄</strong>（佛陀初轉法輪聖地）</div>
                 </div>
                 <div class="py-3.5 grid grid-cols-1 sm:grid-cols-12 gap-2">
-                  <div class="sm:col-span-3 font-display font-medium text-sindoor tabular-nums">17:30–19:30</div>
-                  <div class="sm:col-span-9"><strong class="text-ink-strong">恆河夜祭聖火儀式</strong>（達薩斯瓦梅朵河階梵唄與銅鈴齊鳴）</div>
+                  <div class="sm:col-span-3 font-display font-medium text-terracotta tabular-nums">17:30–19:30</div>
+                  <div class="sm:col-span-9"><strong class="text-ink-strong">恆河夜祭聖火儀式</strong>（達薩斯瓦梅朵河壇七層聖火銅燈）</div>
                 </div>
               </div>
 
-              <div class="bg-warm/80 border border-hairline/60 p-4 text-base space-y-1">
-                <p><strong class="text-peacock">餐食：</strong>早／飯店自助　午／老城精品餐　晚／巴拿拉斯風味料理</p>
-                <p><strong class="text-peacock">住宿（NT$ 3,800／人）：</strong>瓦拉那西續住第 2 晚（Taj Ganges / Guleria Kothi）</p>
+              <div class="bg-warm/75 rounded-2xl p-4 text-base space-y-1">
+                <p><strong class="text-royal">餐食：</strong>早／飯店自助　午／老城精品餐　晚／巴拿拉斯風味料理</p>
+                <p><strong class="text-royal">住宿（均 NT$ 1,900／人晚）：</strong>瓦拉那西續住第 2 晚（THE GANGES GRAND ／ JSR Ganga ／ Pearl Courtyard）</p>
               </div>
             </div>
           </div>
@@ -823,38 +755,38 @@
         <!-- ===== DAY 3 ===== -->
         <article class="editorial-card pt-10 sm:pt-12 pb-8 px-6 sm:px-10 reveal-blur">
           <div class="bookmark-ribbon">
-            <span class="block font-display text-xs tracking-[0.18em] opacity-85">DAY</span>
+            <span class="block font-display text-xs tracking-[0.18em] text-gold-light">DAY</span>
             <span class="block font-display text-[36px] font-light leading-[1.15]">3</span>
           </div>
 
-          <div class="flex flex-wrap items-start justify-between gap-4 pl-0 sm:pl-20 pb-6 border-b border-hairline/60">
+          <div class="flex flex-wrap items-start justify-between gap-4 pl-0 sm:pl-20 pb-6 border-b border-hairline/40">
             <div>
-              <p class="text-base font-semibold text-sindoor tracking-wider">12/20（日）· 瓦拉那西 ✈ 新德里 🚗 亞格拉</p>
+              <p class="text-base font-semibold text-terracotta tracking-wider">12/20（日）· 瓦拉那西 ✈ 新德里 🚗 亞格拉</p>
               <h3 class="font-serif text-2xl sm:text-[26px] font-bold text-ink-strong leading-[1.5] mt-1">
-                自然醒飛返新德里，專屬包車沿亞穆納公路直抵泰姬東門。
+                自然醒飛返新德里，專車直抵泰姬東門 500 公尺步行圈。
               </h3>
             </div>
-            <div class="w-[74px] h-[74px] rounded-full border border-peacock/50 flex flex-col items-center justify-center shrink-0 text-peacock">
+            <div class="w-[74px] h-[74px] rounded-full bg-warm flex flex-col items-center justify-center shrink-0 text-royal">
               <span class="font-display text-xl font-normal leading-none">4h</span>
               <span class="text-xs mt-1 tracking-wider">專車公路</span>
             </div>
           </div>
 
           <div class="pt-7 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-            <div class="lg:col-span-8 divide-y divide-hairline/60 border-t border-b border-hairline/60 text-base">
+            <div class="lg:col-span-8 divide-y divide-hairline/40 text-base">
               <div class="py-3.5 grid grid-cols-1 sm:grid-cols-12 gap-2">
-                <div class="sm:col-span-3 font-display font-medium text-peacock tabular-nums">10:30–13:00</div>
+                <div class="sm:col-span-3 font-display font-medium text-royal tabular-nums">10:30–13:00</div>
                 <div class="sm:col-span-9"><strong class="text-ink-strong">瓦拉那西 ✈ 新德里</strong>（從容享用早餐後赴機場，午間直飛約 1h 30m）</div>
               </div>
               <div class="py-3.5 grid grid-cols-1 sm:grid-cols-12 gap-2">
-                <div class="sm:col-span-3 font-display font-medium text-sindoor tabular-nums">13:30–18:00</div>
-                <div class="sm:col-span-9"><strong class="text-ink-strong">專屬 Innova Crysta 包車赴亞格拉</strong>（220km 亞穆納高速公路，約 3.5–4.5h）</div>
+                <div class="sm:col-span-3 font-display font-medium text-terracotta tabular-nums">13:30–18:00</div>
+                <div class="sm:col-span-9"><strong class="text-ink-strong">專屬 Innova Crysta 包車赴亞格拉</strong>（220km 亞穆納高速公路，入住泰姬東門路四星）</div>
               </div>
             </div>
-            <div class="lg:col-span-4 bg-warm/80 border border-hairline/60 p-5 space-y-2 text-base">
-              <p><strong class="text-peacock">餐食：</strong>早／飯店　午／機場簡餐　晚／蒙兀兒宮廷烤肉</p>
-              <p><strong class="text-peacock">住宿（NT$ 3,400／人）：</strong>亞格拉泰姬東門・Tajview Agra / Courtyard</p>
-              <a href="https://www.google.com/maps/search/?api=1&query=Tajview+Agra+Fatehabad+Road" target="_blank" rel="noopener noreferrer" class="group inline-flex items-center gap-1.5 text-sindoor font-semibold">
+            <div class="lg:col-span-4 bg-warm/75 rounded-2xl p-5 space-y-2 text-base">
+              <p><strong class="text-royal">餐食：</strong>早／飯店　午／機場簡餐　晚／蒙兀兒宮廷烤肉</p>
+              <p><strong class="text-royal">住宿（均 NT$ 1,800／人晚）：</strong>亞格拉泰姬東門步行圈・Hotel Taj Resorts ／ Hotel Atulyaa Taj</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Hotel+Taj+Resorts+Agra" target="_blank" rel="noopener noreferrer" class="group inline-flex items-center gap-1.5 text-terracotta font-semibold">
                 <span>Google Maps 位置</span>
                 <span class="icon-swap" aria-hidden="true">
                   <svg class="icon-primary" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M17 7H8M17 7v9"/></svg>
@@ -867,83 +799,82 @@
 
         <!-- ===== DAY 4 ===== -->
         <article class="editorial-card pt-10 sm:pt-12 pb-8 px-6 sm:px-10 reveal-blur">
-          <div class="bookmark-ribbon bookmark-ribbon--accent">
-            <span class="block font-display text-xs tracking-[0.18em] opacity-85">DAY</span>
+          <div class="bookmark-ribbon bookmark-ribbon--gold">
+            <span class="block font-display text-xs tracking-[0.18em] opacity-90">DAY</span>
             <span class="block font-display text-[36px] font-light leading-[1.15]">4</span>
           </div>
 
-          <div class="flex flex-wrap items-start justify-between gap-4 pl-0 sm:pl-20 pb-6 border-b border-hairline/60">
+          <div class="flex flex-wrap items-start justify-between gap-4 pl-0 sm:pl-20 pb-6 border-b border-hairline/40">
             <div>
-              <p class="text-base font-semibold text-sindoor tracking-wider">12/21（一）· 亞格拉 🚗 阿巴內里月亮井 🚗 齋浦爾</p>
+              <p class="text-base font-semibold text-terracotta tracking-wider">12/21（一）· 亞格拉 🚗 阿巴內里月亮井 🚗 齋浦爾</p>
               <h3 class="font-serif text-2xl sm:text-[26px] font-bold text-ink-strong leading-[1.5] mt-1">
-                清晨凝望大理石泰姬瑪哈陵，午後探訪三千五百級月亮井。
+                步行 5 分鐘搶拍清晨泰姬瑪哈陵，午後探訪三千五百級月亮井。
               </h3>
             </div>
-            <div class="w-[74px] h-[74px] rounded-full border border-sindoor/50 flex flex-col items-center justify-center shrink-0 text-sindoor">
+            <div class="w-[74px] h-[74px] rounded-full bg-gold/15 flex flex-col items-center justify-center shrink-0 text-royal">
               <span class="font-display text-xl font-normal leading-none">250</span>
               <span class="text-xs mt-1 tracking-wider">公里順行</span>
             </div>
           </div>
 
           <div class="pt-7 space-y-7">
-            <!-- Asymmetric 7 : 5 Dual Real Photos -->
-            <div class="grid grid-cols-1 md:grid-cols-12 gap-5">
-              <figure class="md:col-span-7 media-zoom border border-hairline/60 bg-warm">
-                <div class="aspect-[16/10] overflow-hidden">
+            <div class="space-y-5">
+              <figure class="media-zoom rounded-2xl overflow-hidden bg-warm">
+                <div class="aspect-[21/9] overflow-hidden">
+                  <img
+                    src="https://upload.wikimedia.org/wikipedia/commons/3/35/Chand_Baori_perspective_panorama_%28July_2022%29.jpg"
+                    alt="阿巴內里月亮井 Chand Baori 13 層 3,500 級階梯超廣角全景"
+                    class="w-full h-full object-cover object-center"
+                    loading="lazy"
+                  />
+                </div>
+                <figcaption class="px-5 py-3 text-base text-muted">14:00 阿巴內里月亮井（Chand Baori）13 層、3,500 級幾何地宮超廣角全景</figcaption>
+              </figure>
+
+              <figure class="media-zoom rounded-2xl overflow-hidden bg-warm">
+                <div class="aspect-[21/9] overflow-hidden">
                   <img
                     src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Taj_Mahal_Agra_India_2025_04.jpg/1280px-Taj_Mahal_Agra_India_2025_04.jpg"
                     alt="亞格拉泰姬瑪哈陵清晨全景實景"
-                    class="w-full h-full object-cover"
+                    class="w-full h-full object-cover object-center"
                     loading="lazy"
                   />
                 </div>
-                <figcaption class="px-4 py-2.5 text-base text-muted">06:00 泰姬瑪哈陵清晨柔光全景（週一開放、避開週五休園）</figcaption>
-              </figure>
-              <figure class="md:col-span-5 media-zoom border border-hairline/60 bg-warm flex flex-col">
-                <div class="flex-1 min-h-[220px] overflow-hidden">
-                  <img
-                    src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Chand_baori_stepwell.jpg/1280px-Chand_baori_stepwell.jpg"
-                    alt="阿巴內里月亮井 Chand Baori 千層階梯實景"
-                    class="w-full h-full object-cover"
-                    loading="lazy"
-                  />
-                </div>
-                <figcaption class="px-4 py-2.5 text-base text-muted">14:00 阿巴內里月亮井 13 層幾何地宮</figcaption>
+                <figcaption class="px-5 py-3 text-base text-muted">06:00 泰姬瑪哈陵清晨柔光全景（從泰姬東門路飯店步行 5 分鐘直達）</figcaption>
               </figure>
             </div>
 
-            <!-- Horizontal Circular-Node Timeline -->
             <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-2 relative">
-              <div class="hidden sm:block absolute top-[26px] left-[12%] right-[12%] h-[1.5px] bg-hairline"></div>
-              <div class="hidden sm:block absolute top-[26px] left-[12%] right-[38%] h-[1.5px] bg-sindoor"></div>
+              <div class="hidden sm:block absolute top-[26px] left-[12%] right-[12%] h-[1.5px] bg-hairline/70"></div>
+              <div class="hidden sm:block absolute top-[26px] left-[12%] right-[38%] h-[1.5px] bg-gold"></div>
 
               <div class="relative z-10 flex flex-col items-center text-center">
-                <div class="w-14 h-14 rounded-full bg-card border-2 border-sindoor flex items-center justify-center font-display text-sm font-semibold text-sindoor">06:00</div>
+                <div class="w-14 h-14 rounded-full bg-card shadow-sm flex items-center justify-center font-display text-sm font-semibold text-terracotta ring-2 ring-terracotta/40">06:00</div>
                 <p class="font-serif font-bold text-ink mt-2 text-base">泰姬瑪哈陵</p>
-                <p class="text-base text-muted">晨光入園 3h</p>
+                <p class="text-base text-muted">步行 5 分鐘入園</p>
               </div>
               <div class="relative z-10 flex flex-col items-center text-center">
-                <div class="w-14 h-14 rounded-full bg-card border-2 border-peacock flex items-center justify-center font-display text-sm font-semibold text-peacock">10:30</div>
+                <div class="w-14 h-14 rounded-full bg-card shadow-sm flex items-center justify-center font-display text-sm font-semibold text-royal ring-2 ring-royal/20">10:30</div>
                 <p class="font-serif font-bold text-ink mt-2 text-base">專車出發</p>
                 <p class="text-base text-muted">含拉賈斯坦午餐</p>
               </div>
               <div class="relative z-10 flex flex-col items-center text-center">
-                <div class="w-14 h-14 rounded-full bg-card border-2 border-sindoor flex items-center justify-center font-display text-sm font-semibold text-sindoor">14:00</div>
-                <p class="font-serif font-bold text-sindoor mt-2 text-base">千層月亮井</p>
-                <p class="text-base text-sindoor">停留 60 分鐘</p>
+                <div class="w-14 h-14 rounded-full bg-card shadow-sm flex items-center justify-center font-display text-sm font-semibold text-terracotta ring-2 ring-terracotta/40">14:00</div>
+                <p class="font-serif font-bold text-terracotta mt-2 text-base">千層月亮井</p>
+                <p class="text-base text-terracotta">停留 60 分鐘</p>
               </div>
               <div class="relative z-10 flex flex-col items-center text-center">
-                <div class="w-14 h-14 rounded-full bg-card border-2 border-peacock flex items-center justify-center font-display text-sm font-semibold text-peacock">17:30</div>
+                <div class="w-14 h-14 rounded-full bg-card shadow-sm flex items-center justify-center font-display text-sm font-semibold text-royal ring-2 ring-royal/20">17:30</div>
                 <p class="font-serif font-bold text-ink mt-2 text-base">抵齋浦爾</p>
-                <p class="text-base text-muted">五星連泊入住</p>
+                <p class="text-base text-muted">舊城官邸連泊</p>
               </div>
             </div>
 
-            <div class="bg-warm/80 border border-hairline/60 p-4 flex flex-wrap items-center justify-between gap-3 text-base">
-              <span><strong class="text-peacock">餐食：</strong>早／飯店　午／莊園餐　晚／飯店風味餐</span>
+            <div class="bg-warm/75 rounded-2xl p-4 flex flex-wrap items-center justify-between gap-3 text-base">
+              <span><strong class="text-royal">餐食：</strong>早／飯店　午／莊園餐　晚／飯店風味餐</span>
               <span>
-                <strong class="text-peacock">住宿（NT$ 3,500／人）：</strong>Hilton Jaipur / ITC Rajputana
-                <a href="https://www.google.com/maps/search/?api=1&query=Hilton+Jaipur+Hawa+Sadak" target="_blank" rel="noopener noreferrer" class="ml-2 text-sindoor font-semibold hover:underline">Google Maps ↗</a>
+                <strong class="text-royal">住宿（均 NT$ 1,900／人晚）：</strong>Umaid Vilas Haveli ／ Grand Chanakya ／ Diggi Palace
+                <a href="https://www.google.com/maps/search/?api=1&query=Diggi+Palace+Jaipur" target="_blank" rel="noopener noreferrer" class="ml-2 text-terracotta font-semibold hover:underline">Google Maps ↗</a>
               </span>
             </div>
           </div>
@@ -952,49 +883,47 @@
         <!-- ===== DAY 5 ===== -->
         <article class="editorial-card pt-10 sm:pt-12 pb-8 px-6 sm:px-10 reveal-blur">
           <div class="bookmark-ribbon">
-            <span class="block font-display text-xs tracking-[0.18em] opacity-85">DAY</span>
+            <span class="block font-display text-xs tracking-[0.18em] text-gold-light">DAY</span>
             <span class="block font-display text-[36px] font-light leading-[1.15]">5</span>
           </div>
 
-          <div class="flex flex-wrap items-start justify-between gap-4 pl-0 sm:pl-20 pb-6 border-b border-hairline/60">
+          <div class="flex flex-wrap items-start justify-between gap-4 pl-0 sm:pl-20 pb-6 border-b border-hairline/40">
             <div>
-              <p class="text-base font-semibold text-sindoor tracking-wider">12/22（二）· 齋浦爾粉紅之城全日慢遊</p>
+              <p class="text-base font-semibold text-terracotta tracking-wider">12/22（二）· 齋浦爾粉紅之城全日慢遊</p>
               <h3 class="font-serif text-2xl sm:text-[26px] font-bold text-ink-strong leading-[1.5] mt-1">
-                東向晨光中的五層風之宮、琥珀堡鏡宮與舊城尋寶。
+                東向晨光中的五層風之宮、琥珀堡鏡宮與粉紅舊城尋寶。
               </h3>
             </div>
-            <div class="w-[74px] h-[74px] rounded-full border border-peacock/50 flex flex-col items-center justify-center shrink-0 text-peacock">
+            <div class="w-[74px] h-[74px] rounded-full bg-warm flex flex-col items-center justify-center shrink-0 text-royal">
               <span class="font-display text-xl font-normal leading-none">2</span>
               <span class="text-xs mt-1 tracking-wider">晚連泊</span>
             </div>
           </div>
 
           <div class="pt-7 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-            <!-- Left 7 Cols -->
             <div class="lg:col-span-7 space-y-6">
               <p class="text-base text-ink/90 leading-[2.05]">
-                趁 09:00 東向順光最美時段造訪擁有 953 扇紅砂岩蜂窩雕窗的風之宮，再到對街露台喝杯香料奶茶拍下正面全景；午後搭吉普車登上山城琥珀堡，漫步粉紅舊城寶石與織品市集。
+                住在粉紅舊城與風之宮 5 分鐘圈內：09:00 東向順光最美時輕鬆造訪 953 扇紅砂岩雕窗風之宮，再到對街露台拍正面全景；午後吉普車登琥珀堡，漫步 Johari Bazaar 與 Tripolia Bazar 尋寶。
               </p>
 
-              <div class="divide-y divide-hairline/60 border-t border-b border-hairline/60 text-base">
+              <div class="divide-y divide-hairline/40 text-base">
                 <div class="py-3.5 grid grid-cols-1 sm:grid-cols-12 gap-2">
-                  <div class="sm:col-span-3 font-display font-medium text-sindoor tabular-nums">09:00–11:00</div>
+                  <div class="sm:col-span-3 font-display font-medium text-terracotta tabular-nums">09:00–11:00</div>
                   <div class="sm:col-span-9"><strong class="text-ink-strong">風之宮（Hawa Mahal）</strong>與對街高樓露台全景取景</div>
                 </div>
                 <div class="py-3.5 grid grid-cols-1 sm:grid-cols-12 gap-2">
-                  <div class="sm:col-span-3 font-display font-medium text-peacock tabular-nums">11:30–16:30</div>
+                  <div class="sm:col-span-3 font-display font-medium text-royal tabular-nums">11:30–16:30</div>
                   <div class="sm:col-span-9"><strong class="text-ink-strong">琥珀堡吉普車登城 ＋ 城市宮殿 ＋ 粉紅舊城尋寶</strong></div>
                 </div>
               </div>
 
-              <div class="bg-warm/80 border border-hairline/60 p-4 text-base space-y-1">
-                <p><strong class="text-peacock">餐食：</strong>早／飯店　午／拉賈斯坦皇家塔利　晚／粉紅城人氣餐廳</p>
-                <p><strong class="text-peacock">住宿（NT$ 3,500／人）：</strong>齋浦爾續住第 2 晚（Hilton Jaipur / ITC Rajputana）</p>
+              <div class="bg-warm/75 rounded-2xl p-4 text-base space-y-1">
+                <p><strong class="text-royal">餐食：</strong>早／飯店　午／拉賈斯坦皇家塔利　晚／粉紅城人氣餐廳</p>
+                <p><strong class="text-royal">住宿（均 NT$ 1,900／人晚）：</strong>齋浦爾續住第 2 晚（Umaid Vilas Haveli ／ Grand Chanakya ／ Diggi Palace）</p>
               </div>
             </div>
 
-            <!-- Right 5 Cols: Hawa Mahal Photo -->
-            <figure class="lg:col-span-5 media-zoom border border-hairline/60 bg-warm">
+            <figure class="lg:col-span-5 media-zoom rounded-2xl overflow-hidden bg-warm">
               <div class="aspect-[4/3] overflow-hidden">
                 <img
                   src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Hawa_Mahal_east_facade_%2814-07-2022%29.jpg/1280px-Hawa_Mahal_east_facade_%2814-07-2022%29.jpg"
@@ -1008,21 +937,20 @@
           </div>
         </article>
 
-        <!-- ===== DAY 6 & DAY 7 Asymmetric Finale (8 : 4) ===== -->
+        <!-- ===== DAY 6 & DAY 7 Asymmetric Finale ===== -->
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
-          <!-- Day 6 -->
           <article class="lg:col-span-8 editorial-card pt-10 sm:pt-12 pb-8 px-6 sm:px-9 reveal-blur">
             <div class="bookmark-ribbon">
-              <span class="block font-display text-xs tracking-[0.18em] opacity-85">DAY</span>
+              <span class="block font-display text-xs tracking-[0.18em] text-gold-light">DAY</span>
               <span class="block font-display text-[36px] font-light leading-[1.15]">6</span>
             </div>
-            <div class="pl-0 sm:pl-20 pb-5 border-b border-hairline/60">
-              <p class="text-base font-semibold text-sindoor tracking-wider">12/23（三）· 齋浦爾 🚗 新德里 ✈ 桃園（夜航）</p>
+            <div class="pl-0 sm:pl-20 pb-5 border-b border-hairline/40">
+              <p class="text-base font-semibold text-terracotta tracking-wider">12/23（三）· 齋浦爾 🚗 新德里 ✈ 桃園（夜航）</p>
               <h3 class="font-serif text-2xl font-bold text-ink-strong mt-1">重返新德里・胡馬雍陵與長榮直飛返台</h3>
             </div>
 
             <div class="pt-6 space-y-6">
-              <figure class="media-zoom border border-hairline/60 bg-warm">
+              <figure class="media-zoom rounded-2xl overflow-hidden bg-warm">
                 <div class="aspect-[21/9] overflow-hidden">
                   <img
                     src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/20191205_Grobowiec_Humajuna_w_Delhi_1055_6794.jpg/1280px-20191205_Grobowiec_Humajuna_w_Delhi_1055_6794.jpg"
@@ -1031,35 +959,34 @@
                     loading="lazy"
                   />
                 </div>
-                <figcaption class="px-4 py-2 text-base text-muted">實景：新德里胡馬雍陵（Humayun's Tomb）</figcaption>
+                <figcaption class="px-4 py-2.5 text-base text-muted">實景：新德里胡馬雍陵（Humayun's Tomb）</figcaption>
               </figure>
 
-              <div class="divide-y divide-hairline/60 text-base">
+              <div class="divide-y divide-hairline/40 text-base">
                 <div class="py-3 grid grid-cols-1 sm:grid-cols-12 gap-2">
-                  <div class="sm:col-span-3 font-display font-medium text-peacock tabular-nums">08:30–14:00</div>
+                  <div class="sm:col-span-3 font-display font-medium text-royal tabular-nums">08:30–14:00</div>
                   <div class="sm:col-span-9"><strong class="text-ink-strong">包車返回新德里</strong>（約 4.5–5.5h，抵德里享暖胃中式料理）</div>
                 </div>
                 <div class="py-3 grid grid-cols-1 sm:grid-cols-12 gap-2">
-                  <div class="sm:col-span-3 font-display font-medium text-peacock tabular-nums">14:30–16:00</div>
+                  <div class="sm:col-span-3 font-display font-medium text-royal tabular-nums">14:30–16:00</div>
                   <div class="sm:col-span-9"><strong class="text-ink-strong">胡馬雍陵 ／ 康諾特廣場選物</strong>（大吉嶺茶與喀什米爾披肩）</div>
                 </div>
                 <div class="py-3 grid grid-cols-1 sm:grid-cols-12 gap-2">
-                  <div class="sm:col-span-3 font-display font-medium text-sindoor tabular-nums">16:30–19:55</div>
+                  <div class="sm:col-span-3 font-display font-medium text-terracotta tabular-nums">16:30–19:55</div>
                   <div class="sm:col-span-9"><strong class="text-ink-strong">新德里機場（DEL）→ 長榮 BR368 起飛返台</strong></div>
                 </div>
               </div>
             </div>
           </article>
 
-          <!-- Day 7 -->
-          <article class="lg:col-span-4 relative bg-peacock text-card border border-brass/50 pt-12 pb-8 px-7 flex flex-col justify-between reveal-blur delay-200">
-            <div class="bookmark-ribbon bookmark-ribbon--accent">
-              <span class="block font-display text-xs tracking-[0.18em] opacity-85">DAY</span>
+          <article class="lg:col-span-4 relative royal-brocade text-card rounded-[22px] shadow-xl shadow-royal/20 pt-12 pb-8 px-7 flex flex-col justify-between reveal-blur delay-200">
+            <div class="bookmark-ribbon bookmark-ribbon--gold">
+              <span class="block font-display text-xs tracking-[0.18em] opacity-90">DAY</span>
               <span class="block font-display text-[36px] font-light leading-[1.15]">7</span>
             </div>
 
             <div class="pt-6 space-y-5">
-              <p class="font-display text-base tracking-[0.16em] text-brass uppercase">12/24 · CHRISTMAS EVE</p>
+              <p class="font-display text-base tracking-[0.16em] text-gold-light uppercase">12/24 · CHRISTMAS EVE</p>
               <h3 class="font-serif text-2xl sm:text-[26px] font-bold text-card leading-[1.5]">
                 04:20 清晨平安返抵桃園機場。
               </h3>
@@ -1068,56 +995,58 @@
               </p>
             </div>
 
-            <div class="pt-8 border-t border-card/15 mt-8">
-              <p class="font-display text-base text-brass tracking-widest">TPE ⇄ DEL · BR367 / BR368</p>
+            <div class="pt-8 border-t border-gold/25 mt-8">
+              <p class="font-display text-base text-gold-light tracking-widest">TPE ⇄ DEL · BR367 / BR368</p>
             </div>
           </article>
         </div>
-
       </div>
     </section>
 
     <!-- ==================== 03. TRANSPARENT COST BREAKDOWN & 2-PAX CALCULATOR ==================== -->
     <section id="cost-breakdown" class="space-y-16">
       <div class="text-center space-y-4 reveal-blur">
-        <div class="inline-grid grid-cols-2 gap-x-2 gap-y-0 font-serif text-[40px] font-bold text-ink-strong leading-[1.3] tracking-[0.06em]">
+        <div class="inline-grid grid-cols-2 gap-x-2 gap-y-0 font-serif text-[40px] font-bold text-royal leading-[1.3] tracking-[0.06em]">
           <span>透</span><span>明</span>
           <span>試</span><span>算</span>
         </div>
-        <p class="font-display text-[19px] tracking-[0.16em] text-peacock uppercase">COST & CALCULATOR</p>
+        <div class="flex items-center justify-center gap-3">
+          <span class="h-[1px] w-14 bg-gold/60"></span>
+          <span class="font-display text-[19px] tracking-[0.16em] text-gold uppercase">COST & CALCULATOR</span>
+          <span class="h-[1px] w-14 bg-gold/60"></span>
+        </div>
         <p class="text-lg text-muted max-w-2xl mx-auto">
-          點到點包車、每晚 4,000 元內五星住宿與長榮機票全透明拆解；試算器預設長榮機票以 <strong>NT$ 27,500 × 1%</strong> 計入，可隨時取消勾選還原全額。
+          核心景點步行圈住宿（雙人房 NT$ 5,000／晚內、每人 NT$ 2,500／晚內）與長榮 10%（1 折）機票試算一目了然。
         </p>
       </div>
 
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
-        <!-- Left 7 Cols: Itemized Editorial Ledger -->
+        <!-- Left 7 Cols: Itemized Ledger -->
         <div class="lg:col-span-7 space-y-8 reveal-blur">
           <div class="editorial-card overflow-hidden">
-            <div class="px-6 sm:px-8 py-5 bg-peacock text-card flex flex-wrap items-center justify-between gap-2">
+            <div class="px-6 sm:px-8 py-5 royal-brocade text-card flex flex-wrap items-center justify-between gap-2">
               <h3 class="font-serif text-xl font-bold tracking-wider">2026 分項參考費用清單（2 人同行為例）</h3>
-              <span class="font-display text-base text-brass tracking-wider">1 INR ≈ NT$ 0.38</span>
+              <span class="font-display text-base text-gold-light tracking-wider">1 INR ≈ NT$ 0.38</span>
             </div>
 
-            <div class="divide-y divide-hairline/60 text-base">
-              <!-- ① Car & Boat -->
+            <div class="divide-y divide-hairline/40 text-base">
               <div class="p-6 sm:p-7 space-y-3.5">
-                <p class="font-serif text-lg font-bold text-peacock">① 點到點包車與恆河包船（按車計價，加人更省）</p>
-                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 pb-3 border-b border-hairline/40">
+                <p class="font-serif text-lg font-bold text-royal">① 點到點包車與恆河包船（按車計價，加人更省）</p>
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 pb-3 border-b border-hairline/30">
                   <div>
                     <p class="font-semibold text-ink-strong">金三角 4 日專車（德里 → 亞格拉 → 月亮井 → 齋浦爾 → 德里）</p>
                     <p class="text-muted">Toyota Innova Crysta 含司機、油資、跨州稅與過路費</p>
                   </div>
-                  <div class="sm:text-right shrink-0 font-semibold text-sindoor tabular-nums">
+                  <div class="sm:text-right shrink-0 font-semibold text-terracotta tabular-nums">
                     NT$ 10,000 / 車<br /><span class="text-muted font-normal">（2 人分攤 NT$ 5,000/人）</span>
                   </div>
                 </div>
-                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 pb-3 border-b border-hairline/40">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 pb-3 border-b border-hairline/30">
                   <div>
                     <p class="font-semibold text-ink-strong">瓦拉那西機場接送 ＋ 市區包車</p>
                     <p class="text-muted">含 D1 晚間接機、D2 鹿野苑接駁、D3 送機</p>
                   </div>
-                  <div class="sm:text-right shrink-0 font-semibold text-peacock tabular-nums">
+                  <div class="sm:text-right shrink-0 font-semibold text-royal tabular-nums">
                     NT$ 1,400 / 車<br /><span class="text-muted font-normal">（2 人分攤 NT$ 700/人）</span>
                   </div>
                 </div>
@@ -1126,57 +1055,56 @@
                     <p class="font-semibold text-ink-strong">恆河日出專屬木船（2 人包船）</p>
                     <p class="text-muted">05:30–08:30 不併船、自由取景</p>
                   </div>
-                  <div class="sm:text-right shrink-0 font-semibold text-peacock tabular-nums">
+                  <div class="sm:text-right shrink-0 font-semibold text-royal tabular-nums">
                     NT$ 900 / 船<br /><span class="text-muted font-normal">（2 人分攤 NT$ 450/人）</span>
                   </div>
                 </div>
               </div>
 
-              <!-- ② 5 Nights Hotels -->
+              <!-- ② Updated Core Walking-Circle 4-Star & Heritage Hotels -->
               <div class="p-6 sm:p-7 bg-warm/45 space-y-2.5">
                 <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
-                  <p class="font-serif text-lg font-bold text-peacock">② 5 晚五星住宿（全數控管於 NT$ 4,000／人／晚內）</p>
-                  <span class="px-3 py-0.5 border border-sindoor/40 text-sindoor font-semibold text-sm">均價 NT$ 3,600/人晚</span>
+                  <p class="font-serif text-lg font-bold text-royal">② 5 晚核心步行圈四星／古蹟住宿（雙人房 NT$ 5,000／晚內）</p>
+                  <span class="px-3 py-0.5 rounded-full bg-terracotta/12 text-terracotta font-semibold text-sm">均 NT$ 1,880/人晚</span>
                 </div>
-                <div class="flex justify-between gap-3"><span>D1–D2 瓦拉那西連泊 2 晚（河岸精品雙人房含早）</span><span class="font-semibold text-peacock tabular-nums shrink-0">NT$ 7,600 / 人</span></div>
-                <div class="flex justify-between gap-3"><span>D3 亞格拉 1 晚（泰姬東門周邊五星含早）</span><span class="font-semibold text-peacock tabular-nums shrink-0">NT$ 3,400 / 人</span></div>
-                <div class="flex justify-between gap-3"><span>D4–D5 齋浦爾連泊 2 晚（C-Scheme 五星含早）</span><span class="font-semibold text-peacock tabular-nums shrink-0">NT$ 7,000 / 人</span></div>
-                <div class="pt-2.5 border-t border-hairline/60 flex justify-between gap-3 font-bold text-sindoor">
-                  <span>5 晚住宿小計（每人）</span>
-                  <span class="tabular-nums">NT$ 18,000 / 人</span>
+                <div class="flex justify-between gap-3"><span>D1–D2 瓦拉那西連泊 2 晚（河壇步行圈・約 NT$ 3,800/房晚）</span><span class="font-semibold text-royal tabular-nums shrink-0">NT$ 3,800 / 人</span></div>
+                <div class="flex justify-between gap-3"><span>D3 亞格拉 1 晚（泰姬東門步行圈・約 NT$ 3,600/房晚）</span><span class="font-semibold text-royal tabular-nums shrink-0">NT$ 1,800 / 人</span></div>
+                <div class="flex justify-between gap-3"><span>D4–D5 齋浦爾連泊 2 晚（粉紅舊城圈・約 NT$ 3,800/房晚）</span><span class="font-semibold text-royal tabular-nums shrink-0">NT$ 3,800 / 人</span></div>
+                <div class="pt-2.5 border-t border-hairline/40 flex justify-between gap-3 font-bold text-terracotta">
+                  <span>5 晚住宿小計（每人・兩人一室）</span>
+                  <span class="tabular-nums">NT$ 9,400 / 人</span>
                 </div>
               </div>
 
               <!-- ③ Flights & Others -->
               <div class="p-6 sm:p-7 space-y-2.5">
-                <p class="font-serif text-lg font-bold text-peacock">③ 機票、門票、餐食與簽證（按人計價）</p>
+                <p class="font-serif text-lg font-bold text-royal">③ 機票、門票、餐食與簽證（按人計價）</p>
                 <div class="flex flex-wrap justify-between gap-3 items-baseline">
                   <span>
                     長榮直飛經濟艙來回（TPE ⇄ DEL 含稅）
-                    <span id="evaLedgerTag" class="ml-1.5 px-2 py-0.5 bg-sindoor/10 text-sindoor text-sm font-semibold">目前採 1% 試算</span>
+                    <span id="evaLedgerTag" class="ml-1.5 px-2.5 py-0.5 rounded-full bg-terracotta/12 text-terracotta text-sm font-semibold">目前採 10% 試算（原價 27,500）</span>
                   </span>
-                  <span id="evaLedgerPrice" class="font-bold text-sindoor tabular-nums shrink-0">NT$ 275 / 人</span>
+                  <span id="evaLedgerPrice" class="font-bold text-terracotta tabular-nums shrink-0">NT$ 2,750 / 人</span>
                 </div>
-                <div class="flex justify-between gap-3"><span>印度國內線來回（DEL ⇄ VNS 含託運行李）</span><span class="font-semibold text-peacock tabular-nums shrink-0">NT$ 5,400 / 人</span></div>
-                <div class="flex justify-between gap-3"><span>四大景點門票（泰姬、風之宮、琥珀堡、胡馬雍陵；月亮井免費）</span><span class="font-semibold text-peacock tabular-nums shrink-0">NT$ 1,200 / 人</span></div>
-                <div class="flex justify-between gap-3"><span>精選午晚餐食與瓶裝水預算 ＋ 印度電子簽證 e-Visa</span><span class="font-semibold text-peacock tabular-nums shrink-0">NT$ 5,700 / 人</span></div>
+                <div class="flex justify-between gap-3"><span>印度國內線來回（DEL ⇄ VNS 含託運行李）</span><span class="font-semibold text-royal tabular-nums shrink-0">NT$ 5,400 / 人</span></div>
+                <div class="flex justify-between gap-3"><span>四大景點門票（泰姬、風之宮、琥珀堡、胡馬雍陵；月亮井免費）</span><span class="font-semibold text-royal tabular-nums shrink-0">NT$ 1,200 / 人</span></div>
+                <div class="flex justify-between gap-3"><span>精選午晚餐食與瓶裝水預算 ＋ 印度電子簽證 e-Visa</span><span class="font-semibold text-royal tabular-nums shrink-0">NT$ 5,700 / 人</span></div>
               </div>
             </div>
           </div>
 
-          <!-- Included / Excluded -->
           <div class="grid grid-cols-1 md:grid-cols-2 gap-5 text-base">
             <div class="editorial-card p-6 space-y-3">
-              <p class="font-serif text-lg font-bold text-peacock border-b border-hairline/60 pb-2">✓ 試算已包含</p>
+              <p class="font-serif text-lg font-bold text-royal border-b border-hairline/40 pb-2">✓ 試算已包含</p>
               <ul class="space-y-1.5 text-ink/90">
-                <li>· 長榮國際直飛（可切換 1%／全額）＋ 國內線</li>
+                <li>· 長榮國際直飛（可切換 10%／全額）＋ 國內線</li>
                 <li>· 金三角 4 日包車 ＋ 瓦拉那西接送 ＋ 恆河包船</li>
-                <li>· 5 晚五星住宿含早餐（均 NT$ 3,600/人晚）</li>
+                <li>· 5 晚核心步行圈四星／古蹟住宿含早（均 NT$ 1,880/人晚）</li>
                 <li>· 景點首道門票、餐食預算與 e-Visa</li>
               </ul>
             </div>
-            <div class="bg-warm/80 border border-hairline/70 p-6 space-y-3">
-              <p class="font-serif text-lg font-bold text-ink-strong border-b border-hairline/60 pb-2">✕ 未包含（自理）</p>
+            <div class="bg-warm/80 rounded-[22px] p-6 space-y-3">
+              <p class="font-serif text-lg font-bold text-ink-strong border-b border-hairline/40 pb-2">✕ 未包含（自理）</p>
               <ul class="space-y-1.5 text-muted">
                 <li>· 司機與船夫小費（約 ₹500–800/日）</li>
                 <li>· 個人旅平險與班機延誤險</li>
@@ -1186,115 +1114,111 @@
           </div>
         </div>
 
-        <!-- Right 5 Cols: Interactive Calculator + Peacock Editorial Summary -->
+        <!-- Right 5 Cols: Interactive Calculator + Royal Burgundy Summary Card -->
         <div class="lg:col-span-5 space-y-6 reveal-blur delay-200">
           <div class="editorial-card p-6 sm:p-7 space-y-5">
-            <div class="border-b border-hairline/60 pb-3.5">
-              <p class="font-display text-sm tracking-[0.16em] text-sindoor uppercase">LIVE CALCULATOR</p>
-              <h3 class="font-serif text-2xl font-bold text-peacock mt-0.5">2 人小團即時試算器</h3>
+            <div class="border-b border-hairline/40 pb-3.5">
+              <p class="font-display text-sm tracking-[0.16em] text-gold uppercase">LIVE CALCULATOR</p>
+              <h3 class="font-serif text-2xl font-bold text-royal mt-0.5">2 人小團即時試算器</h3>
             </div>
 
-            <!-- Departure Select -->
             <div class="space-y-2">
-              <label for="departureDate" class="block text-base font-semibold text-peacock">出發檔期（長榮 BR367 / BR368）</label>
-              <select id="departureDate" class="w-full border border-hairline bg-warm/60 px-4 py-3 text-base font-medium text-ink focus:outline-none focus:border-peacock">
+              <label for="departureDate" class="block text-base font-semibold text-royal">出發檔期（長榮 BR367 / BR368）</label>
+              <select id="departureDate" class="w-full rounded-xl bg-warm/80 px-4 py-3 text-base font-medium text-ink focus:outline-none focus:ring-2 focus:ring-royal/25">
                 <option value="0" data-label="2026/12/18 (五) – 12/24 (四) 聖誕首發團">2026/12/18 (五) – 12/24 (四) 聖誕首發團</option>
                 <option value="3000" data-label="2026/12/25 (五) – 12/31 (四) 跨年團">2026/12/25 (五) – 12/31 (四) 跨年團（+NT$ 3,000/人）</option>
                 <option value="-1500" data-label="2027/01/08 (五) – 01/14 (四) 冬季團">2027/01/08 (五) – 01/14 (四) 冬季團（-NT$ 1,500/人）</option>
               </select>
             </div>
 
-            <!-- Pax Steppers -->
             <div class="space-y-3">
-              <div class="flex items-center justify-between p-4 bg-warm/60 border border-hairline/70">
+              <div class="flex items-center justify-between p-4 rounded-xl bg-warm/75">
                 <div>
-                  <p class="text-base font-bold text-peacock">成人人數（預設 2 人）</p>
+                  <p class="text-base font-bold text-royal">成人人數（預設 2 人）</p>
                   <p class="text-base text-muted">可增至 8 人平攤包車</p>
                 </div>
                 <div class="flex items-center gap-3">
-                  <button type="button" data-step="adult" data-delta="-1" class="w-10 h-10 border border-hairline bg-card text-peacock hover:bg-peacock hover:text-card transition-colors flex items-center justify-center text-xl font-bold">−</button>
-                  <span id="adultCount" class="w-7 text-center font-display text-2xl font-medium text-peacock tabular-nums">2</span>
-                  <button type="button" data-step="adult" data-delta="1" class="w-10 h-10 border border-hairline bg-card text-peacock hover:bg-peacock hover:text-card transition-colors flex items-center justify-center text-xl font-bold">+</button>
+                  <button type="button" data-step="adult" data-delta="-1" class="w-10 h-10 rounded-full bg-card text-royal shadow-sm hover:bg-royal hover:text-card transition-colors flex items-center justify-center text-xl font-bold">−</button>
+                  <span id="adultCount" class="w-7 text-center font-display text-2xl font-medium text-royal tabular-nums">2</span>
+                  <button type="button" data-step="adult" data-delta="1" class="w-10 h-10 rounded-full bg-card text-royal shadow-sm hover:bg-royal hover:text-card transition-colors flex items-center justify-center text-xl font-bold">+</button>
                 </div>
               </div>
 
-              <div class="flex items-center justify-between p-4 bg-warm/60 border border-hairline/70">
+              <div class="flex items-center justify-between p-4 rounded-xl bg-warm/75">
                 <div>
-                  <p class="text-base font-bold text-peacock">兒童不佔床</p>
-                  <p class="text-base text-muted">免住宿費（省 NT$ 18,000）</p>
+                  <p class="text-base font-bold text-royal">兒童不佔床</p>
+                  <p class="text-base text-muted">免住宿費（省 NT$ 9,400）</p>
                 </div>
                 <div class="flex items-center gap-3">
-                  <button type="button" data-step="child" data-delta="-1" class="w-10 h-10 border border-hairline bg-card text-peacock hover:bg-peacock hover:text-card transition-colors flex items-center justify-center text-xl font-bold">−</button>
-                  <span id="childCount" class="w-7 text-center font-display text-2xl font-medium text-peacock tabular-nums">0</span>
-                  <button type="button" data-step="child" data-delta="1" class="w-10 h-10 border border-hairline bg-card text-peacock hover:bg-peacock hover:text-card transition-colors flex items-center justify-center text-xl font-bold">+</button>
+                  <button type="button" data-step="child" data-delta="-1" class="w-10 h-10 rounded-full bg-card text-royal shadow-sm hover:bg-royal hover:text-card transition-colors flex items-center justify-center text-xl font-bold">−</button>
+                  <span id="childCount" class="w-7 text-center font-display text-2xl font-medium text-royal tabular-nums">0</span>
+                  <button type="button" data-step="child" data-delta="1" class="w-10 h-10 rounded-full bg-card text-royal shadow-sm hover:bg-royal hover:text-card transition-colors flex items-center justify-center text-xl font-bold">+</button>
                 </div>
               </div>
             </div>
 
-            <!-- Options including EVA Air 27,500 * 1% Toggle (Checked by default, uncheck to restore 27,500) -->
             <div class="space-y-3">
-              <label class="flex items-start gap-3.5 p-4 border-2 border-sindoor/55 bg-sindoor/[0.05] cursor-pointer hover:border-sindoor transition-colors">
-                <input type="checkbox" id="optEvaOnePercent" checked class="mt-1.5 accent-sindoor w-5 h-5 shrink-0" />
+              <label class="flex items-start gap-3.5 p-4 rounded-xl bg-terracotta/[0.09] cursor-pointer hover:bg-terracotta/[0.14] transition-colors">
+                <input type="checkbox" id="optEvaOnePercent" checked class="mt-1.5 accent-terracotta w-5 h-5 shrink-0" />
                 <span class="text-base">
-                  <strong class="text-sindoor block font-serif">長榮直飛經濟艙來回 1% 優惠試算（NT$ 27,500 × 1%）</strong>
-                  <span class="text-ink/80 block mt-0.5" id="evaToggleHint">已勾選：以 NT$ 275／人計入；取消勾選即可還原為全額 NT$ 27,500／人</span>
+                  <strong class="text-terracotta block font-serif">長榮直飛經濟艙來回 10%（1 折）優惠試算（NT$ 27,500 × 10%）</strong>
+                  <span class="text-ink/80 block mt-0.5" id="evaToggleHint">已勾選：以 NT$ 2,750／人計入；取消勾選即可還原為全額 NT$ 27,500／人</span>
                 </span>
               </label>
 
-              <label class="flex items-start gap-3.5 p-3.5 border border-hairline/80 bg-warm/45 cursor-pointer hover:border-peacock transition-colors">
-                <input type="checkbox" id="optChineseGuide" class="mt-1.5 accent-peacock w-5 h-5 shrink-0" />
+              <label class="flex items-start gap-3.5 p-3.5 rounded-xl bg-warm/65 cursor-pointer hover:bg-warm transition-colors">
+                <input type="checkbox" id="optChineseGuide" class="mt-1.5 accent-royal w-5 h-5 shrink-0" />
                 <span class="text-base">
-                  <strong class="text-peacock block">加聘全程在地中文導遊</strong>
+                  <strong class="text-royal block">加聘全程在地中文導遊</strong>
                   <span class="text-muted">全團 +NT$ 12,000（按人數平攤）</span>
                 </span>
               </label>
 
-              <label class="flex items-start gap-3.5 p-3.5 border border-hairline/80 bg-warm/45 cursor-pointer hover:border-peacock transition-colors">
-                <input type="checkbox" id="optSingleRoom" class="mt-1.5 accent-peacock w-5 h-5 shrink-0" />
+              <label class="flex items-start gap-3.5 p-3.5 rounded-xl bg-warm/65 cursor-pointer hover:bg-warm transition-colors">
+                <input type="checkbox" id="optSingleRoom" class="mt-1.5 accent-royal w-5 h-5 shrink-0" />
                 <span class="text-base">
-                  <strong class="text-peacock block">升等每人 1 間單人房</strong>
-                  <span class="text-muted">5 晚單人房差 +NT$ 15,000 / 人</span>
+                  <strong class="text-royal block">升等每人 1 間單人房</strong>
+                  <span class="text-muted">5 晚單人房差 +NT$ 9,400 / 人</span>
                 </span>
               </label>
             </div>
           </div>
 
-          <!-- Editorial Peacock Indigo Summary Card -->
           <div class="editorial-card overflow-hidden">
-            <div class="bg-peacock text-card p-7 space-y-2 border-b-2 border-brass">
+            <div class="royal-brocade text-card p-7 space-y-2">
               <div class="flex items-center justify-between gap-2 text-base">
-                <span class="font-display tracking-[0.14em] text-brass uppercase">ESTIMATED TOTAL</span>
-                <span class="px-3 py-0.5 bg-sindoor text-card text-sm font-semibold tracking-wider">2 人即出發</span>
+                <span class="font-display tracking-[0.14em] text-gold-light uppercase">ESTIMATED TOTAL</span>
+                <span class="px-3 py-0.5 rounded-full bg-gold text-royal-deep text-sm font-bold tracking-wider">2 人即出發</span>
               </div>
-              <p class="font-display text-4xl sm:text-[42px] font-normal text-card tabular-nums tracking-tight pt-1" id="cardTotal">NT$ 73,450</p>
-              <p class="text-base text-card/85 tabular-nums" id="cardPerPerson">平均每人 NT$ 36,725（全含預估）</p>
+              <p class="font-display text-4xl sm:text-[42px] font-normal text-card tabular-nums tracking-tight pt-1" id="cardTotal">NT$ 61,200</p>
+              <p class="text-base text-card/85 tabular-nums" id="cardPerPerson">平均每人 NT$ 30,600（全含預估）</p>
             </div>
 
             <div class="p-6 sm:p-7 space-y-4 text-base">
-              <div class="space-y-2.5 border-b border-hairline/60 pb-4">
+              <div class="space-y-2.5 border-b border-hairline/40 pb-4">
                 <div class="flex justify-between gap-3">
                   <span class="text-muted shrink-0">行程檔期</span>
-                  <span class="font-semibold text-peacock text-right" id="cardDate">2026/12/18 (五) – 12/24 (四) 聖誕首發團</span>
+                  <span class="font-semibold text-royal text-right" id="cardDate">2026/12/18 (五) – 12/24 (四) 聖誕首發團</span>
                 </div>
                 <div class="flex justify-between gap-3">
                   <span class="text-muted shrink-0">試算人數</span>
-                  <span class="font-semibold text-peacock text-right" id="cardPax">成人 2 位</span>
+                  <span class="font-semibold text-royal text-right" id="cardPax">成人 2 位</span>
                 </div>
                 <div class="flex justify-between gap-3">
                   <span class="text-muted shrink-0">長榮直飛來回</span>
-                  <span class="font-bold text-sindoor text-right tabular-nums" id="cardEvaFare">NT$ 275 / 人（1%）</span>
+                  <span class="font-bold text-terracotta text-right tabular-nums" id="cardEvaFare">NT$ 2,750 / 人（10%）</span>
                 </div>
                 <div class="flex justify-between gap-3">
                   <span class="text-muted shrink-0">包車＋包船平攤</span>
-                  <span class="font-semibold text-peacock text-right tabular-nums" id="cardCarShare">NT$ 6,150 / 人</span>
+                  <span class="font-semibold text-royal text-right tabular-nums" id="cardCarShare">NT$ 6,150 / 人</span>
                 </div>
                 <div class="flex justify-between gap-3">
-                  <span class="text-muted shrink-0">5 晚住宿均價</span>
-                  <span class="font-semibold text-peacock text-right tabular-nums">NT$ 3,600 / 人 / 晚</span>
+                  <span class="text-muted shrink-0">5 晚步行圈住宿均價</span>
+                  <span class="font-semibold text-royal text-right tabular-nums">NT$ 1,880 / 人 / 晚</span>
                 </div>
               </div>
 
-              <button type="button" data-open-modal class="btn-kinetic w-full py-4 px-6 bg-sindoor hover:bg-sindoor-dark text-card text-base font-bold tracking-[0.14em]">
+              <button type="button" data-open-modal class="btn-kinetic w-full py-4 px-6 rounded-full bg-royal hover:bg-royal-deep text-card text-base font-bold tracking-[0.14em] shadow-md shadow-royal/20">
                 <span class="kinetic-wrap">
                   <span class="label-primary">立即預約・客製 2 人出發</span>
                   <span class="label-clone" aria-hidden="true">立即預約・客製 2 人出發</span>
@@ -1307,107 +1231,238 @@
       </div>
     </section>
 
-    <!-- ==================== 04. STAYS & DINING (ASYMMETRIC 7 : 5) ==================== -->
+    <!-- ==================== 04. UPDATED CORE WALKING-CIRCLE 4★ & HERITAGE HOTELS DIRECTORY ==================== -->
     <section id="stay-dining" class="space-y-14">
       <div class="text-center space-y-4 reveal-blur">
-        <div class="inline-grid grid-cols-2 gap-x-2 gap-y-0 font-serif text-[40px] font-bold text-ink-strong leading-[1.3] tracking-[0.06em]">
+        <div class="inline-grid grid-cols-2 gap-x-2 gap-y-0 font-serif text-[40px] font-bold text-royal leading-[1.3] tracking-[0.06em]">
           <span>嚴</span><span>選</span>
           <span>旅</span><span>宿</span>
         </div>
-        <p class="font-display text-[19px] tracking-[0.16em] text-peacock uppercase">STAYS & DINING</p>
+        <div class="flex items-center justify-center gap-3">
+          <span class="h-[1px] w-14 bg-gold/60"></span>
+          <span class="font-display text-[19px] tracking-[0.16em] text-gold uppercase">HERITAGE STAYS & DINING</span>
+          <span class="h-[1px] w-14 bg-gold/60"></span>
+        </div>
+        <p class="text-lg text-muted max-w-2xl mx-auto">
+          全數嚴選緊鄰主景點步行圈之四星級與古蹟官邸飯店，雙人房含稅壓在 <strong>TWD 5,000／晚以內</strong>（每人每晚 TWD 2,500 內），清晨免搭車趕場。
+        </p>
       </div>
 
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
-        <!-- Left 7 Cols -->
-        <div class="lg:col-span-7 editorial-card overflow-hidden flex flex-col reveal-blur">
-          <div class="media-zoom aspect-[16/9] overflow-hidden bg-warm">
-            <img
-              src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1400&q=85"
-              alt="北印度五星宮殿風格飯店與庭園泳池"
-              class="w-full h-full object-cover"
-              loading="lazy"
-            />
-          </div>
-          <div class="p-7 space-y-4">
-            <div class="flex flex-wrap items-center justify-between gap-2">
-              <h3 class="font-serif text-2xl font-bold text-peacock">三城連泊五星旅宿清單</h3>
-              <span class="px-3 py-0.5 bg-peacock text-card text-sm tracking-wider">皆 NT$ 4,000／人晚以內</span>
+      <!-- 3-City Detailed Hotel Cards -->
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-7">
+
+        <!-- 1. Varanasi -->
+        <div class="editorial-card p-7 space-y-5 flex flex-col justify-between reveal-blur">
+          <div class="space-y-5">
+            <div class="flex items-center justify-between gap-2 pb-3 border-b border-hairline/40">
+              <div>
+                <p class="font-display text-sm tracking-widest text-terracotta uppercase">D1–D2 · VARANASI</p>
+                <h3 class="font-serif text-2xl font-bold text-royal mt-0.5">瓦拉那西｜河壇步行圈</h3>
+              </div>
+              <span class="px-3 py-1 rounded-full bg-royal text-gold-light text-sm font-semibold">步行 3–10 分</span>
             </div>
-            <div class="divide-y divide-hairline/60 text-base">
-              <div class="py-3 flex flex-wrap items-center justify-between gap-2">
-                <span><strong class="text-ink-strong">D1–D2 瓦拉那西（連泊 2 晚）：</strong>Taj Ganges / Guleria Kothi（NT$ 3,800/人）</span>
-                <a href="https://www.google.com/maps/search/?api=1&query=Taj+Ganges+Varanasi" target="_blank" rel="noopener noreferrer" class="text-sindoor font-semibold hover:opacity-70">地圖 ↗</a>
+
+            <div class="space-y-4 text-base">
+              <div class="p-4 rounded-xl bg-warm/65 space-y-1.5">
+                <div class="flex items-center justify-between gap-2">
+                  <strong class="font-serif text-ink-strong">THE GANGES GRAND</strong>
+                  <span class="text-gold font-bold shrink-0">★ 4.0 四星</span>
+                </div>
+                <p class="text-muted">Godowlia 路口步行 5 分鐘至達薩斯瓦梅朵河壇，免穿窄巷好上下行李；頂樓景觀餐廳。</p>
+                <div class="flex items-center justify-between pt-1">
+                  <span class="font-semibold text-royal">雙人房 TWD 2,800–4,200／晚</span>
+                  <a href="https://www.google.com/maps/search/?api=1&query=THE+GANGES+GRAND+Varanasi" target="_blank" rel="noopener noreferrer" class="text-terracotta font-semibold hover:underline">地圖 ↗</a>
+                </div>
               </div>
-              <div class="py-3 flex flex-wrap items-center justify-between gap-2">
-                <span><strong class="text-ink-strong">D3 亞格拉（1 晚）：</strong>Tajview Agra / Courtyard（NT$ 3,400/人）</span>
-                <a href="https://www.google.com/maps/search/?api=1&query=Tajview+Agra+Fatehabad+Road" target="_blank" rel="noopener noreferrer" class="text-sindoor font-semibold hover:opacity-70">地圖 ↗</a>
+
+              <div class="p-4 rounded-xl bg-warm/65 space-y-1.5">
+                <div class="flex items-center justify-between gap-2">
+                  <strong class="font-serif text-ink-strong">Hotel JSR Ganga</strong>
+                  <span class="text-gold font-bold shrink-0">★ 4.0 河畔</span>
+                </div>
+                <p class="text-muted">位於 Ahilyabai Ghat 旁，緊鄰主夜祭河壇，下樓即恆河階梯「推門見恆河」。</p>
+                <div class="flex items-center justify-between pt-1">
+                  <span class="font-semibold text-royal">雙人房 TWD 3,200–4,600／晚</span>
+                  <a href="https://www.google.com/maps/search/?api=1&query=Hotel+JSR+Ganga+Varanasi" target="_blank" rel="noopener noreferrer" class="text-terracotta font-semibold hover:underline">地圖 ↗</a>
+                </div>
               </div>
-              <div class="py-3 flex flex-wrap items-center justify-between gap-2">
-                <span><strong class="text-ink-strong">D4–D5 齋浦爾（連泊 2 晚）：</strong>Hilton Jaipur / ITC Rajputana（NT$ 3,500/人）</span>
-                <a href="https://www.google.com/maps/search/?api=1&query=Hilton+Jaipur+Rajasthan" target="_blank" rel="noopener noreferrer" class="text-sindoor font-semibold hover:opacity-70">地圖 ↗</a>
+
+              <div class="p-4 rounded-xl bg-warm/65 space-y-1.5">
+                <div class="flex items-center justify-between gap-2">
+                  <strong class="font-serif text-ink-strong">Pearl Courtyard</strong>
+                  <span class="text-gold font-bold shrink-0">★ 4.4 古蹟</span>
+                </div>
+                <p class="text-muted">19 世紀百年宅邸中庭花園，距河壇步行 10 分鐘，專車可直接開至飯店門口。</p>
+                <div class="flex items-center justify-between pt-1">
+                  <span class="font-semibold text-royal">雙人房 TWD 3,000–4,500／晚</span>
+                  <a href="https://www.google.com/maps/search/?api=1&query=Pearl+Courtyard+Varanasi" target="_blank" rel="noopener noreferrer" class="text-terracotta font-semibold hover:underline">地圖 ↗</a>
+                </div>
               </div>
             </div>
           </div>
+
+          <p class="text-sm text-muted pt-3 border-t border-hairline/35">
+            註：平價河岸第一排另有 Alka Hotel；若升級頂級五星宮殿則為 BrijRama Palace（約 TWD 15,000+／晚）。
+          </p>
         </div>
 
-        <!-- Right 5 Cols -->
-        <div class="lg:col-span-5 editorial-card overflow-hidden flex flex-col reveal-blur delay-200">
-          <div class="media-zoom aspect-[4/3] overflow-hidden bg-warm">
-            <img
-              src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=1400&q=85"
-              alt="蒙兀兒宮廷烤肉與拉賈斯坦皇家塔利饗宴"
-              class="w-full h-full object-cover"
-              loading="lazy"
-            />
+        <!-- 2. Agra -->
+        <div class="editorial-card p-7 space-y-5 flex flex-col justify-between reveal-blur delay-100">
+          <div class="space-y-5">
+            <div class="flex items-center justify-between gap-2 pb-3 border-b border-hairline/40">
+              <div>
+                <p class="font-display text-sm tracking-widest text-terracotta uppercase">D3 · AGRA</p>
+                <h3 class="font-serif text-2xl font-bold text-royal mt-0.5">亞格拉｜泰姬東門圈</h3>
+              </div>
+              <span class="px-3 py-1 rounded-full bg-royal text-gold-light text-sm font-semibold">步行 5–8 分</span>
+            </div>
+
+            <div class="space-y-4 text-base">
+              <div class="p-4 rounded-xl bg-warm/65 space-y-1.5">
+                <div class="flex items-center justify-between gap-2">
+                  <strong class="font-serif text-ink-strong">Hotel Taj Resorts</strong>
+                  <span class="text-gold font-bold shrink-0">★ 4.4 四星</span>
+                </div>
+                <p class="text-muted">距泰姬瑪哈陵東門僅 500–600 公尺，頂樓泳池與露台餐廳可直接遠眺泰姬圓頂。</p>
+                <div class="flex items-center justify-between pt-1">
+                  <span class="font-semibold text-royal">雙人房 TWD 2,800–4,200／晚</span>
+                  <a href="https://www.google.com/maps/search/?api=1&query=Hotel+Taj+Resorts+Agra" target="_blank" rel="noopener noreferrer" class="text-terracotta font-semibold hover:underline">地圖 ↗</a>
+                </div>
+              </div>
+
+              <div class="p-4 rounded-xl bg-warm/65 space-y-1.5">
+                <div class="flex items-center justify-between gap-2">
+                  <strong class="font-serif text-ink-strong">Hotel Atulyaa Taj</strong>
+                  <span class="text-gold font-bold shrink-0">★ 4.4 四星</span>
+                </div>
+                <p class="text-muted">同位於泰姬東門路（步行 7–8 分鐘），林蔭步道與咖啡廳環繞，設高空泳池與泰姬景觀露台。</p>
+                <div class="flex items-center justify-between pt-1">
+                  <span class="font-semibold text-royal">雙人房 TWD 2,600–3,800／晚</span>
+                  <a href="https://www.google.com/maps/search/?api=1&query=Hotel+Atulyaa+Taj+Agra" target="_blank" rel="noopener noreferrer" class="text-terracotta font-semibold hover:underline">地圖 ↗</a>
+                </div>
+              </div>
+            </div>
           </div>
-          <div class="p-7 space-y-4 flex-1">
-            <h3 class="font-serif text-2xl font-bold text-peacock">安心品味的北印宮廷美饌</h3>
-            <ul class="space-y-3 text-base text-ink/90">
-              <li><strong class="text-ink-strong">五星自助早餐：</strong>現烤窯烤饢餅、香料奶茶與歐陸早點。</li>
-              <li><strong class="text-ink-strong">亞格拉蒙兀兒烤肉：</strong>香料嫩羊與番紅花長米，溫潤不嗆辣。</li>
-              <li><strong class="text-ink-strong">齋浦爾皇家塔利：</strong>多道小碟蔬食與坦都里風味拼盤。</li>
-              <li><strong class="text-ink-strong">返台前暖胃中菜：</strong>德里中式料理調劑，車上供應瓶裝水。</li>
-            </ul>
+
+          <p class="text-sm text-muted pt-3 border-t border-hairline/35">
+            註：若偏好度假型大型設施，Tajganj 商圈的 Howard Plaza The Fern 與 Mansingh Palace 距泰姬陵約 1.5–2 公里（車程 5 分鐘內）。
+          </p>
+        </div>
+
+        <!-- 3. Jaipur -->
+        <div class="editorial-card p-7 space-y-5 flex flex-col justify-between reveal-blur delay-200">
+          <div class="space-y-5">
+            <div class="flex items-center justify-between gap-2 pb-3 border-b border-hairline/40">
+              <div>
+                <p class="font-display text-sm tracking-widest text-terracotta uppercase">D4–D5 · JAIPUR</p>
+                <h3 class="font-serif text-2xl font-bold text-royal mt-0.5">齋浦爾｜粉紅舊城圈</h3>
+              </div>
+              <span class="px-3 py-1 rounded-full bg-royal text-gold-light text-sm font-semibold">5–8 分達風之宮</span>
+            </div>
+
+            <div class="space-y-4 text-base">
+              <div class="p-4 rounded-xl bg-warm/65 space-y-1.5">
+                <div class="flex items-center justify-between gap-2">
+                  <strong class="font-serif text-ink-strong">The Umaid Vilas Royal Heritage Haveli</strong>
+                  <span class="text-gold font-bold shrink-0">★ 4.3 官邸</span>
+                </div>
+                <p class="text-muted">粉紅舊城心臟地帶（Tripolia Bazar 旁），步行至風之宮 5–8 分鐘；雕花拱門與手繪壁畫。</p>
+                <div class="flex items-center justify-between pt-1">
+                  <span class="font-semibold text-royal">雙人房 TWD 2,600–4,000／晚</span>
+                  <a href="https://www.google.com/maps/search/?api=1&query=The+Umaid+Vilas+Royal+Heritage+Haveli+Jaipur" target="_blank" rel="noopener noreferrer" class="text-terracotta font-semibold hover:underline">地圖 ↗</a>
+                </div>
+              </div>
+
+              <div class="p-4 rounded-xl bg-warm/65 space-y-1.5">
+                <div class="flex items-center justify-between gap-2">
+                  <strong class="font-serif text-ink-strong">Leisure Inn Grand Chanakya</strong>
+                  <span class="text-gold font-bold shrink-0">★ 4.2 四星</span>
+                </div>
+                <p class="text-muted">緊鄰舊城入口 MI Road，開車至風之宮 5–7 分鐘，好停車進出並附高空景觀餐廳。</p>
+                <div class="flex items-center justify-between pt-1">
+                  <span class="font-semibold text-royal">雙人房 TWD 2,800–4,200／晚</span>
+                  <a href="https://www.google.com/maps/search/?api=1&query=Leisure+Inn+Grand+Chanakya+Jaipur" target="_blank" rel="noopener noreferrer" class="text-terracotta font-semibold hover:underline">地圖 ↗</a>
+                </div>
+              </div>
+
+              <div class="p-4 rounded-xl bg-warm/65 space-y-1.5">
+                <div class="flex items-center justify-between gap-2">
+                  <strong class="font-serif text-ink-strong">Diggi Palace – A Heritage Hotel</strong>
+                  <span class="text-gold font-bold shrink-0">★ 4.4 宮殿</span>
+                </div>
+                <p class="text-muted">粉紅舊城南門外步行圈，大片草坪與古老宮殿，兼具皇宮氛圍與市中心清幽花園。</p>
+                <div class="flex items-center justify-between pt-1">
+                  <span class="font-semibold text-royal">雙人房 TWD 3,500–4,800／晚</span>
+                  <a href="https://www.google.com/maps/search/?api=1&query=Diggi+Palace+Jaipur" target="_blank" rel="noopener noreferrer" class="text-terracotta font-semibold hover:underline">地圖 ↗</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <p class="text-sm text-muted pt-3 border-t border-hairline/35">
+            註：往琥珀堡動線上另有平價四星 Hotel Indo Prime 與 Hotel Amayra（位於 Amer Road）。
+          </p>
+        </div>
+      </div>
+
+      <!-- Dining Banner -->
+      <div class="editorial-card overflow-hidden grid grid-cols-1 lg:grid-cols-12 items-center reveal-blur">
+        <div class="lg:col-span-5 media-zoom h-full min-h-[260px] bg-warm">
+          <img
+            src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=1400&q=85"
+            alt="蒙兀兒宮廷烤肉與拉賈斯坦皇家塔利饗宴"
+            class="w-full h-full object-cover"
+            loading="lazy"
+          />
+        </div>
+        <div class="lg:col-span-7 p-7 sm:p-10 space-y-4">
+          <p class="font-display text-sm tracking-[0.18em] text-gold uppercase">ROYAL CUISINE</p>
+          <h3 class="font-serif text-2xl sm:text-3xl font-bold text-royal">安心品味的北印宮廷美饌</h3>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-base text-ink/90 pt-2">
+            <div class="p-4 rounded-xl bg-warm/65"><strong class="text-royal block">四星與古蹟自助早餐</strong>現烤窯烤饢餅、香料奶茶與歐陸早點。</div>
+            <div class="p-4 rounded-xl bg-warm/65"><strong class="text-royal block">亞格拉蒙兀兒烤肉</strong>香料嫩羊與番紅花長米，溫潤不嗆辣。</div>
+            <div class="p-4 rounded-xl bg-warm/65"><strong class="text-royal block">齋浦爾皇家塔利</strong>多道小碟蔬食與坦都里風味拼盤。</div>
+            <div class="p-4 rounded-xl bg-warm/65"><strong class="text-royal block">返台前暖胃中菜</strong>德里中式料理調劑，車上供應瓶裝水。</div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ==================== 05. EDITORIAL FAQ ACCORDION (4 : 8) ==================== -->
+    <!-- ==================== 05. EDITORIAL FAQ ACCORDION ==================== -->
     <section id="faq" class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
       <div class="lg:col-span-4 space-y-5 reveal-blur">
-        <p class="font-display text-lg tracking-[0.16em] text-peacock uppercase">05 / TRAVEL NOTES</p>
-        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-ink-strong leading-[1.35]">行前實務問答</h2>
+        <p class="font-display text-lg tracking-[0.16em] text-gold uppercase">05 / TRAVEL NOTES</p>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-royal leading-[1.35]">行前實務問答</h2>
         <p class="text-base text-muted leading-[2]">
-          整理 12 月冬季轉機銜接、清晨恆河保暖與 2 人專屬包車最常被問到的細節。
+          整理 12 月冬季轉機銜接、清晨恆河保暖與核心步行圈住宿最常被問到的細節。
         </p>
       </div>
 
-      <div class="lg:col-span-8 editorial-card divide-y divide-hairline/60 reveal-blur delay-100">
+      <div class="lg:col-span-8 editorial-card divide-y divide-hairline/40 reveal-blur delay-100">
         <details open class="p-6 sm:p-7">
-          <summary class="cursor-pointer flex items-center justify-between gap-4 font-serif text-xl font-bold text-peacock select-none">
+          <summary class="cursor-pointer flex items-center justify-between gap-4 font-serif text-xl font-bold text-royal select-none">
             <span>12/18 抵達德里直接轉國內線飛瓦拉那西，轉機時間夠嗎？</span>
-            <svg class="chevron-icon w-5 h-5 text-muted shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+            <svg class="chevron-icon w-5 h-5 text-gold shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
           </summary>
           <p class="mt-4 text-base text-ink/85 leading-[2]">
-            長榮 BR367 於 15:35 抵達新德里 T3 航廈，預留約 3 小時入境與領行李，銜接 18:30–19:30 間出發的國內線班機非常充裕，且隔天 12/19 清晨 05:30 就能直接搭船賞恆河日出，動線最流暢。
+            長榮 BR367 於 15:35 抵達新德里 T3 航廈，預留約 3 小時入境與領行李，銜接 18:30–19:30 間出發的國內線班機非常充裕，且隔天 12/19 清晨 05:30 就能步行至河壇搭船賞恆河日出，動線最流暢。
           </p>
         </details>
 
         <details class="p-6 sm:p-7">
-          <summary class="cursor-pointer flex items-center justify-between gap-4 font-serif text-xl font-bold text-peacock select-none">
-            <span>2 人成行私家包車跟大團有什麼差別？</span>
-            <svg class="chevron-icon w-5 h-5 text-muted shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+          <summary class="cursor-pointer flex items-center justify-between gap-4 font-serif text-xl font-bold text-royal select-none">
+            <span>住在核心景點步行圈有什麼實際好處？</span>
+            <svg class="chevron-icon w-5 h-5 text-gold shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
           </summary>
           <p class="mt-4 text-base text-ink/85 leading-[2]">
-            2 人專屬 Toyota Innova Crysta 與專職司機，完全不進購物站、不等人集合，早上拍泰姬瑪哈陵或逛月亮井想多留半小時都可彈性調整；若湊到 3–4 位親友同行，包車與包船費還能再平攤。
+            瓦拉那西清晨 05:30 搭日出木船與亞格拉 06:00 搶第一批進泰姬瑪哈陵都不必提早 40 分鐘起床拉車，步行 5–8 分鐘即可抵達，逛完還能輕鬆回房用早餐與補眠，且雙人房含稅皆控制在 TWD 5,000／晚內。
           </p>
         </details>
 
         <details class="p-6 sm:p-7">
-          <summary class="cursor-pointer flex items-center justify-between gap-4 font-serif text-xl font-bold text-peacock select-none">
+          <summary class="cursor-pointer flex items-center justify-between gap-4 font-serif text-xl font-bold text-royal select-none">
             <span>12 月北印天氣與清晨保暖怎麼準備？</span>
-            <svg class="chevron-icon w-5 h-5 text-muted shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+            <svg class="chevron-icon w-5 h-5 text-gold shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
           </summary>
           <p class="mt-4 text-base text-ink/85 leading-[2]">
             12 月是北印乾季，白天陽光溫暖約 18–24°C，但清晨搭船賞恆河日出與參觀泰姬瑪哈陵氣溫約 8–12°C 且偶有晨霧，建議攜帶輕羽絨或防風外套、圍巾與口罩。
@@ -1415,58 +1470,57 @@
         </details>
       </div>
     </section>
-
   </main>
 
-  <!-- ==================== FOOTER ==================== -->
-  <footer class="border-t border-hairline bg-peacock text-card py-14 pr-14 sm:pr-24">
+  <!-- ==================== ROYAL BURGUNDY FOOTER (Inspired by style/6854bad...jpg) ==================== -->
+  <footer class="royal-brocade text-card py-14 pr-14 sm:pr-24 border-t-2 border-gold/50">
     <div class="max-w-[1380px] mx-auto px-6 sm:px-12 lg:px-16 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
       <div>
-        <p class="font-display text-sm tracking-[0.2em] text-brass uppercase">NORTH INDIA PRIVATE JOURNEY</p>
+        <p class="font-display text-sm tracking-[0.2em] text-gold-light uppercase">ROYAL NORTH INDIA PRIVATE JOURNEY</p>
         <p class="font-serif text-xl font-bold text-card mt-1">金色北印度 · 12/18–12/24 2 人私家行旅</p>
       </div>
       <p class="text-base text-card/75 max-w-lg">
-        航班參考長榮直飛 BR367 / BR368，包車與住宿為 2026 市場參考行情；地標實景取自 Wikimedia Commons 與 Unsplash。
+        航班參考長榮直飛 BR367 / BR368，包車與核心步行圈四星／古蹟住宿為 2026 市場參考行情；地標實景取自 Wikimedia Commons 與 Unsplash。
       </p>
     </div>
   </footer>
 
   <!-- ==================== NATIVE <dialog> BOOKING MODAL ==================== -->
-  <dialog id="inquiryModal" class="p-0 w-[92vw] max-w-lg bg-card text-ink border border-hairline shadow-2xl">
+  <dialog id="inquiryModal" class="rounded-3xl p-0 w-[92vw] max-w-lg bg-card text-ink border-0 shadow-2xl">
     <div class="p-7 sm:p-8 space-y-5">
-      <div class="flex items-start justify-between gap-4 border-b border-hairline/60 pb-4">
+      <div class="flex items-start justify-between gap-4 border-b border-hairline/40 pb-4">
         <div>
-          <p class="font-display text-sm tracking-[0.18em] text-sindoor uppercase">PRIVATE 2-PAX RESERVATION</p>
-          <h3 class="font-serif text-2xl font-bold text-peacock mt-1">預約 2 人私家北印度行程</h3>
+          <p class="font-display text-sm tracking-[0.18em] text-gold uppercase">PRIVATE 2-PAX RESERVATION</p>
+          <h3 class="font-serif text-2xl font-bold text-royal mt-1">預約 2 人私家北印度行程</h3>
         </div>
-        <button type="button" id="closeModalBtn" aria-label="關閉視窗" class="w-10 h-10 hover:bg-warm flex items-center justify-center text-xl text-muted hover:text-peacock">✕</button>
+        <button type="button" id="closeModalBtn" aria-label="關閉視窗" class="w-10 h-10 rounded-full hover:bg-warm flex items-center justify-center text-xl text-muted hover:text-royal">✕</button>
       </div>
 
-      <div class="p-4 bg-warm border border-hairline/70 text-base text-peacock space-y-1">
+      <div class="p-4 rounded-2xl bg-warm text-base text-royal space-y-1">
         <p><strong id="modalSelection">2026/12/18 (五) – 12/24 (四) 聖誕首發團</strong></p>
-        <p class="text-muted" id="modalQuote">成人 2 位｜試算總預算 NT$ 73,450</p>
+        <p class="text-muted" id="modalQuote">成人 2 位｜試算總預算 NT$ 61,200</p>
       </div>
 
       <form id="inquiryForm" class="space-y-4">
         <div>
           <label class="block text-base font-semibold text-muted mb-1" for="guestName">聯絡人姓名 *</label>
-          <input id="guestName" type="text" required placeholder="請輸入中文全名" class="w-full border border-hairline bg-white px-4 py-3 text-base focus:outline-none focus:border-peacock" />
+          <input id="guestName" type="text" required placeholder="請輸入中文全名" class="w-full rounded-xl bg-warm/70 px-4 py-3 text-base focus:outline-none focus:ring-2 focus:ring-royal/25" />
         </div>
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
           <div>
             <label class="block text-base font-semibold text-muted mb-1" for="guestPhone">聯絡電話 *</label>
-            <input id="guestPhone" type="tel" required placeholder="0912-345-678" class="w-full border border-hairline bg-white px-4 py-3 text-base focus:outline-none focus:border-peacock" />
+            <input id="guestPhone" type="tel" required placeholder="0912-345-678" class="w-full rounded-xl bg-warm/70 px-4 py-3 text-base focus:outline-none focus:ring-2 focus:ring-royal/25" />
           </div>
           <div>
             <label class="block text-base font-semibold text-muted mb-1" for="guestEmail">電子信箱 *</label>
-            <input id="guestEmail" type="email" required placeholder="name@example.com" class="w-full border border-hairline bg-white px-4 py-3 text-base focus:outline-none focus:border-peacock" />
+            <input id="guestEmail" type="email" required placeholder="name@example.com" class="w-full rounded-xl bg-warm/70 px-4 py-3 text-base focus:outline-none focus:ring-2 focus:ring-royal/25" />
           </div>
         </div>
         <div>
           <label class="block text-base font-semibold text-muted mb-1" for="guestNote">備註需求（選填）</label>
-          <textarea id="guestNote" rows="2" placeholder="如素食、飯店偏好或想增減景點" class="w-full border border-hairline bg-white px-4 py-2.5 text-base focus:outline-none focus:border-peacock"></textarea>
+          <textarea id="guestNote" rows="2" placeholder="如偏好飯店（如 Pearl Courtyard / Hotel Taj Resorts / Diggi Palace）或飲食需求" class="w-full rounded-xl bg-warm/70 px-4 py-2.5 text-base focus:outline-none focus:ring-2 focus:ring-royal/25"></textarea>
         </div>
-        <button type="submit" class="btn-kinetic w-full py-3.5 bg-sindoor hover:bg-sindoor-dark text-card text-base font-bold tracking-[0.12em]">
+        <button type="submit" class="btn-kinetic w-full py-3.5 rounded-full bg-royal hover:bg-royal-deep text-card text-base font-bold tracking-[0.12em]">
           <span class="kinetic-wrap">
             <span class="label-primary">送出私家小團預約</span>
             <span class="label-clone" aria-hidden="true">送出私家小團預約</span>
@@ -1475,10 +1529,10 @@
       </form>
 
       <div id="modalSuccess" class="hidden py-6 text-center space-y-3">
-        <div class="w-14 h-14 mx-auto rounded-full bg-peacock text-brass flex items-center justify-center text-2xl font-bold">✓</div>
-        <h4 class="font-serif text-2xl font-bold text-peacock">已收到您的私家小團預約</h4>
+        <div class="w-14 h-14 mx-auto rounded-full bg-royal text-gold-light flex items-center justify-center text-2xl font-bold">✓</div>
+        <h4 class="font-serif text-2xl font-bold text-royal">已收到您的私家小團預約</h4>
         <p class="text-base text-muted leading-relaxed">專屬顧問將於 1 個工作小時內與您確認班機與飯店細節，無須立即付款。</p>
-        <button type="button" id="doneModalBtn" class="px-6 py-3 bg-peacock text-card text-base font-semibold">返回行程頁面</button>
+        <button type="button" id="doneModalBtn" class="px-6 py-3 rounded-full bg-royal text-card text-base font-semibold">返回行程頁面</button>
       </div>
     </div>
   </dialog>
@@ -1486,8 +1540,8 @@
   <!-- ==================== VANILLA JS: CALCULATOR + SCROLL REVEAL + DRAWER ==================== -->
   <script>
     (function () {
-      /* --- 1. Soft Blur-to-Focus Scroll Reveal (IntersectionObserver) --- */
-      const revealEls = document.querySelectorAll('.reveal-blur, .reveal-drift');
+      /* --- 1. Soft Blur-to-Focus Scroll Reveal --- */
+      const revealEls = document.querySelectorAll('.reveal-blur');
       if ('IntersectionObserver' in window) {
         const io = new IntersectionObserver((entries) => {
           entries.forEach((entry) => {
@@ -1496,7 +1550,7 @@
               io.unobserve(entry.target);
             }
           });
-        }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+        }, { threshold: 0.1, rootMargin: '0px 0px -30px 0px' });
         revealEls.forEach((el) => io.observe(el));
       } else {
         revealEls.forEach((el) => el.classList.add('is-visible'));
@@ -1518,17 +1572,18 @@
       backdrop.addEventListener('click', closeDrawer);
       document.querySelectorAll('.drawer-link').forEach((link) => link.addEventListener('click', closeDrawer));
 
-      /* --- 3. Interactive 2-Pax Cost Calculator (with EVA 27,500 * 1% Toggle) --- */
+      /* --- 3. Interactive 2-Pax Cost Calculator (Core Walking-Circle Stays + EVA 10% Toggle) --- */
       const state = { adult: 2, child: 0 };
 
       const EVA_FULL_FARE = 27500;
-      const EVA_ONE_PERCENT_RATE = 0.01; // 27,500 * 1% = NT$ 275 / 人
+      const EVA_DISCOUNT_RATE = 0.10; // 27,500 * 10% = NT$ 2,750 / 人
 
-      const SHARED_TRANSPORT_TOTAL = 10000 + 1400 + 900; // 金三角4日包車 + 瓦拉那西接送 + 恆河包船 = NT$ 12,300
-      const NON_EVA_ADULT_FIXED = 5400 + 18000 + 1200 + 5700; // 國內線 + 5晚宿(18,000) + 門票 + 餐食簽證 = NT$ 30,300
-      const NON_EVA_CHILD_FIXED = 5400 + 1200 + 5700;         // 兒童不佔床免住宿 = NT$ 12,300
+      const SHARED_TRANSPORT_TOTAL = 10000 + 1400 + 900; // NT$ 12,300
+      const HOTEL_5_NIGHTS_PER_PERSON = 3800 + 1800 + 3800; // NT$ 9,400 / 人（均 NT$ 1,880/人晚）
+      const NON_EVA_ADULT_FIXED = 5400 + HOTEL_5_NIGHTS_PER_PERSON + 1200 + 5700; // NT$ 21,700
+      const NON_EVA_CHILD_FIXED = 5400 + 1200 + 5700; // 不佔床免住宿 = NT$ 12,300
       const CHINESE_GUIDE_TOTAL = 12000;
-      const SINGLE_ROOM_SUPP = 15000;
+      const SINGLE_ROOM_SUPP = 9400; // 5 晚單人房差
 
       const el = {
         dateSelect: document.getElementById('departureDate'),
@@ -1561,8 +1616,8 @@
         const seasonDelta = Number(dateOpt.value);
         const totalPax = state.adult + state.child;
 
-        const isOnePct = el.optEvaOnePct.checked;
-        const evaFarePerPerson = isOnePct ? Math.round(EVA_FULL_FARE * EVA_ONE_PERCENT_RATE) : EVA_FULL_FARE;
+        const isDiscounted = el.optEvaOnePct.checked;
+        const evaFarePerPerson = isDiscounted ? Math.round(EVA_FULL_FARE * EVA_DISCOUNT_RATE) : EVA_FULL_FARE;
 
         const carTotal = totalPax > 4 ? SHARED_TRANSPORT_TOTAL + 3500 : SHARED_TRANSPORT_TOTAL;
         const guideTotal = el.optGuide.checked ? CHINESE_GUIDE_TOTAL : 0;
@@ -1581,23 +1636,22 @@
           ? `成人 ${state.adult} 位、兒童 ${state.child} 位`
           : `成人 ${state.adult} 位`;
 
-        // Sync EVA Air 1% vs Full Fare labels everywhere
-        if (isOnePct) {
-          el.evaToggleHint.textContent = '已勾選：以 NT$ 275／人計入；取消勾選即可還原為全額 NT$ 27,500／人';
+        if (isDiscounted) {
+          el.evaToggleHint.textContent = '已勾選：以 NT$ 2,750／人計入；取消勾選即可還原為全額 NT$ 27,500／人';
           el.evaLedgerPrice.textContent = `${fmt(evaFarePerPerson)} / 人`;
-          el.evaLedgerPrice.className = 'font-bold text-sindoor tabular-nums shrink-0';
-          el.evaLedgerTag.textContent = '目前採 1% 試算（原價 27,500）';
-          el.evaLedgerTag.className = 'ml-1.5 px-2 py-0.5 bg-sindoor/10 text-sindoor text-sm font-semibold';
-          el.cardEvaFare.textContent = `${fmt(evaFarePerPerson)} / 人（1%）`;
-          el.cardEvaFare.className = 'font-bold text-sindoor text-right tabular-nums';
+          el.evaLedgerPrice.className = 'font-bold text-terracotta tabular-nums shrink-0';
+          el.evaLedgerTag.textContent = '目前採 10% 試算（原價 27,500）';
+          el.evaLedgerTag.className = 'ml-1.5 px-2.5 py-0.5 rounded-full bg-terracotta/12 text-terracotta text-sm font-semibold';
+          el.cardEvaFare.textContent = `${fmt(evaFarePerPerson)} / 人（10%）`;
+          el.cardEvaFare.className = 'font-bold text-terracotta text-right tabular-nums';
         } else {
           el.evaToggleHint.textContent = '已取消勾選：已還原為全額 NT$ 27,500／人';
           el.evaLedgerPrice.textContent = `${fmt(evaFarePerPerson)} / 人`;
-          el.evaLedgerPrice.className = 'font-bold text-peacock tabular-nums shrink-0';
+          el.evaLedgerPrice.className = 'font-bold text-royal tabular-nums shrink-0';
           el.evaLedgerTag.textContent = '全額票價';
-          el.evaLedgerTag.className = 'ml-1.5 px-2 py-0.5 bg-peacock/10 text-peacock text-sm font-semibold';
+          el.evaLedgerTag.className = 'ml-1.5 px-2.5 py-0.5 rounded-full bg-royal/10 text-royal text-sm font-semibold';
           el.cardEvaFare.textContent = `${fmt(evaFarePerPerson)} / 人（全額）`;
-          el.cardEvaFare.className = 'font-bold text-peacock text-right tabular-nums';
+          el.cardEvaFare.className = 'font-bold text-royal text-right tabular-nums';
         }
 
         el.adultCount.textContent = state.adult;
